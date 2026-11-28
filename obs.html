@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sobreimpressió OBS · Eleccions 29N · Ona Codinenca</title>
+<!--
+  Sobreimpressió per a OBS (font «Navegador», 1920 × 1080, fons transparent). Dades en directe de la fulla.
+  ?modo=faldo    franja a baix (per defecte)
+  ?modo=complet  pantalla sencera
+  ?modo=ticker   línia que passa
+  ?fons=1        fons de prova (només per veure-ho al navegador; a OBS NO)
+  ?demo          números inventats que van pujant
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800&family=Inter:wght@500;600;700;800&display=swap">
+<style>
+:root{--ona:#6E8F3A;--deep:#4F6B24;--fg:#1E2419;--muted:#5A6350;--track:#E9ECE3;--panel:rgba(255,255,255,.97)}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:transparent}
+body{font-family:"Inter",system-ui,sans-serif;color:var(--fg)}
+body.fons{background:radial-gradient(ellipse at 30% 35%,#6b7a8c 0%,#3b4450 45%,#1c2026 100%)}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;opacity:0;transition:opacity .5s ease}
+#stage.on{opacity:1}
+.logo{display:block;filter:brightness(0) invert(1)}
+.num{font-family:"Bitter",Georgia,serif;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.ell{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* ---------- FALDÓ ---------- */
+#faldo{position:absolute;left:96px;bottom:60px;width:1728px;height:196px;display:flex;border-radius:10px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+#faldo .cap{width:300px;flex:none;background:var(--deep);color:#fff;padding:20px 24px;display:flex;flex-direction:column;justify-content:space-between}
+#faldo .cap .logo{height:50px;width:auto;margin-left:-6px}
+#faldo .cap .t{font-size:18px;font-weight:600;opacity:.9;margin-top:6px}
+#faldo .cap .esc{font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+#faldo .cap .escN{font-size:44px;line-height:1}
+#faldo .cap .prog{height:6px;background:rgba(255,255,255,.25);border-radius:3px;margin-top:8px;overflow:hidden}
+#faldo .cap .prog i{display:block;height:100%;background:#fff;width:0;transition:width 1s ease}
+#faldo .cols{position:relative;flex:1;background:var(--panel)}
+#faldo .col{position:absolute;top:0;height:100%;padding:18px 14px 16px;transition:left .9s cubic-bezier(.5,0,.2,1);border-left:1px solid #E3E6DC}
+#faldo .col:first-child{border-left:0}
+#faldo .col .str{position:absolute;left:0;right:0;top:0;height:8px}
+#faldo .col .nom{font-size:22px;font-weight:700;margin-top:4px}
+#faldo .col .pc{font-size:54px;line-height:1.05;margin-top:6px}
+#faldo .col .pc small{font-size:30px}
+#faldo .col .vt{font-size:19px;font-weight:500;color:var(--muted);margin-top:2px}
+#faldo .col .bar{position:absolute;left:14px;right:14px;bottom:16px;height:8px;background:var(--track);border-radius:4px;overflow:hidden}
+#faldo .col .bar i{display:block;height:100%;width:0;transition:width 1s ease}
+
+/* ---------- COMPLET ---------- */
+#complet{position:absolute;left:96px;top:72px;width:1728px;height:936px;background:var(--panel);border-radius:12px;overflow:hidden;box-shadow:0 8px 32px rgba(0,0,0,.35)}
+#complet .cap{height:150px;background:var(--deep);color:#fff;display:flex;align-items:center;padding:0 48px;gap:40px}
+#complet .cap .logo{height:64px;width:auto}
+#complet .cap .tt{flex:1}
+#complet .cap .t1{font-family:"Bitter",Georgia,serif;font-weight:800;font-size:42px;line-height:1.1}
+#complet .cap .t2{font-size:22px;font-weight:600;opacity:.85;margin-top:4px}
+#complet .cap .esc{text-align:right}
+#complet .cap .escK{font-size:16px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+#complet .cap .escN{font-size:60px;line-height:1}
+#complet .cap .escM{font-size:18px;opacity:.85;margin-top:2px}
+#complet .badge{display:inline-block;background:#fff;color:var(--deep);font-size:15px;font-weight:800;letter-spacing:.08em;padding:4px 10px;border-radius:4px;margin-bottom:8px}
+#complet .rows{position:relative;height:690px;margin:22px 48px 0}
+#complet .row{position:absolute;left:0;right:0;height:80px;display:flex;align-items:center;gap:24px;transition:top .9s cubic-bezier(.5,0,.2,1)}
+#complet .row .sw{width:14px;height:56px;border-radius:3px;flex:none}
+#complet .row .nom{width:330px;flex:none;font-size:34px;font-weight:700}
+#complet .row .bar{flex:1;height:40px;background:var(--track);border-radius:5px;overflow:hidden}
+#complet .row .bar i{display:block;height:100%;width:0;transition:width 1s ease;border-radius:5px}
+#complet .row .pc{width:190px;flex:none;text-align:right;font-size:54px;line-height:1}
+#complet .row .pc small{font-size:30px}
+#complet .row .vt{width:150px;flex:none;text-align:right;font-size:24px;font-weight:600;color:var(--muted)}
+#complet .row .r23{width:170px;flex:none;text-align:right;font-size:22px;font-weight:500;color:var(--muted)}
+#complet .row.alt .nom,#complet .row.alt .pc{color:var(--muted)}
+#complet .peu{position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font-size:20px;font-weight:500;color:var(--muted)}
+
+/* ---------- TICKER ---------- */
+#ticker{position:absolute;left:0;right:0;bottom:48px;height:76px;display:flex;box-shadow:0 4px 18px rgba(0,0,0,.35)}
+#ticker .cap{flex:none;background:var(--deep);color:#fff;display:flex;align-items:center;gap:20px;padding:0 28px 0 96px}
+#ticker .cap .logo{height:34px;width:auto}
+#ticker .cap .esc{font-size:24px;font-weight:800;letter-spacing:.03em;white-space:nowrap}
+#ticker .vp{flex:1;overflow:hidden;background:var(--panel);display:flex;align-items:center}
+#ticker .track{display:flex;white-space:nowrap;will-change:transform}
+#ticker .track.anim{animation:passa linear infinite}
+#ticker .it{display:inline-flex;align-items:center;gap:12px;font-size:30px;font-weight:700;padding:0 34px}
+#ticker .it i{width:18px;height:18px;border-radius:50%;display:inline-block}
+#ticker .it .num{font-size:34px}
+#ticker .it .vt{font-size:22px;font-weight:600;color:var(--muted)}
+@keyframes passa{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+/* ========= Lògica de dades: la mateixa del giny (index.html) ========= */
+const CONFIG = {
+  // Font principal: la fulla en directe (pestanya "Entrada de dades", gid=12). Cal que la fulla estigui
+  // compartida com a "Qualsevol persona amb l'enllaç: LECTOR". Llegeix les dades al moment.
+  csvViu: "https://docs.google.com/spreadsheets/d/1e6iMBITaT4oST5oIbllKUnfcdV664T-v2K8KvSZ2J0k/gviz/tq?tqx=out:csv&gid=12&headers=0",
+  // Recanvi si la principal falla: la versió "Publicar al web" (va amb ~30 s de retard i de vegades
+  // Google serveix còpies antigues; per això, en aquest mode, mai s'accepten dades amb menys vots que les darreres)
+  csvPublicat: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSyZDitFZpVx6YvGhRGa3v7OEFRjDVyNb-bPdZmoUBTm3glNf7FeY5_5YskX3F23_tSv6-_ccSR-kXb/pub?gid=12&single=true&output=csv",
+  refreshSeconds: 15,
+  llindarXarxes: 100,          // % escrutat a partir del qual es pot publicar la imatge (xarxes.html)
+  // Disposició de la fulla, per si la capçalera no arriba (la font en directe la perd):
+  // meses a les columnes B–I, TOTAL a la K
+  columnesMeses: [1,2,3,4,5,6,7,8], columnaTotal: 10,
+  censDefecte: 4834,          // s'usa si la fila "Cens" de la fulla és 0
+  participacio2023: 0.583,
+  // Color i vots del 23J 2023 per a cada partit, pel nom EXACTE de la fila a la fulla.
+  // El giny mostra els noms tal com són a la fulla i agafa sol qualsevol partit nou
+  // (entre la fila 3 i la primera fila buida). Un partit que no surti aquí es pinta gris i compta com a "nou".
+  partits: {
+    "PSC-PSOE":        {color:"#D7191C", v23:727},
+    "ERC":             {color:"#F2A900", v23:573},
+    "JxCAT":           {color:"#1BB5A6", v23:485},
+    "Comuns-FA":       {color:"#B5246F", v23:433},   // 2023: SUMAR
+    "Alhora":          {color:"#6D4C9F", v23:null},
+    "PP":              {color:"#1D79C9", v23:180},
+    "VOX":             {color:"#5FAF2C", v23:154},
+    "Partit Comunista":{color:"#9E1B1B", v23:null},
+    "SALF":            {color:"#7A5C3E", v23:null},
+    "Frente Obrero":   {color:"#C2410C", v23:null},
+    "Democracia sXXI": {color:"#5B7083", v23:null},
+  },
+  colorDefecte: "#8A9480",
+  // 23J 2023, de la pestanya "Resum de dades" (col. V): vots vàlids = candidatures + blancs = 2.790 (nuls 30 a part).
+  // Els % es calculen sobre vots vàlids, com fa la fulla i com fa el Ministeri.
+  valids2023: 2790,
+  // Partits del 2023 que no es presenten el 2026 (surten en una nota)
+  noPresentats2023: [["CUP",128],["PACMA",36],["PDeCAT",32],["Altres",16]],
+};
+
+const num = s => { s=(s||"").trim().replace(/\./g,"").replace(",","."); const n=parseFloat(s); return isFinite(n)?n:0; };
+
+function parseCSV(text){
+  const rows=[]; let row=[], f="", q=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(q){ if(c==='"'){ if(text[i+1]==='"'){f+='"';i++;} else q=false; } else f+=c; }
+    else if(c==='"') q=true;
+    else if(c===','){ row.push(f); f=""; }
+    else if(c==='\n'){ row.push(f); rows.push(row); row=[]; f=""; }
+    else if(c!=='\r') f+=c;
+  }
+  if(f||row.length){ row.push(f); rows.push(row); }
+  return rows;
+}
+
+function readSheet(rows){
+  const head = rows[0]||[];
+  let iTot = head.findIndex(h=>h.trim().toUpperCase()==="TOTAL");
+  let mesaCols = []; if(iTot>0) for(let i=1;i<iTot;i++) if(head[i].trim()) mesaCols.push(i);
+  if(iTot<=0 || !mesaCols.length){ iTot = CONFIG.columnaTotal; mesaCols = CONFIG.columnesMeses.slice(); }
+  const byLabel = {}; rows.forEach(r=>{ const k=(r[0]||"").trim(); if(k && !(k in byLabel)) byLabel[k]=r; });
+  const val = (label) => { const r=byLabel[label]; if(!r) return 0; return iTot>0 ? num(r[iTot]) : mesaCols.reduce((s,i)=>s+num(r[i]),0); };
+  const perMesa = (label) => { const r=byLabel[label]; return mesaCols.map(i=> r?num(r[i]):0); };
+  const e0 = ((rows[1]||[])[0]||"").trim();          // cel·la A2, p. ex. "78,50%"
+  const escFulla = e0.includes("%") ? num(e0)/100 : num(e0);
+  // Partits = files des de la 3a fins a la primera fila buida, amb el nom tal com és a la fulla
+  // (la font en directe es menja les files buides, així que també s'atura a la fila "Blancs" o qualsevol altra fila fixa)
+  const FIXES = ["blancs","nuls","total","vots 20h","alerta","vots 12h","vots 18h","cens"];
+  const noms = []; for(let i=2;i<rows.length;i++){ const k=(rows[i][0]||"").trim(); if(!k || FIXES.includes(k.toLowerCase())) break; noms.push(k); }
+  const partits = noms.map(k=>{ const c=CONFIG.partits[k]||{}; return {key:k, nom:k, color:c.color||CONFIG.colorDefecte, v23:(c.v23??null), v:val(k)}; });
+  const blancs = val("Blancs"), nuls = val("Nuls");
+  const totalMesa = perMesa("Total");
+  const meses = mesaCols.length;
+  // Compte: a la fulla, la cel·la TOTAL de la fila "Cens" (K24) és =K19 (els Vots 20h), no el cens.
+  // Per això el cens se suma mesa a mesa (B24:I24); si està buit, s'usa el valor per defecte.
+  const censMeses = perMesa("Cens");
+  const cens = censMeses.reduce((s,v)=>s+v,0) || CONFIG.censDefecte;
+  const censComptat = censMeses.some(v=>v>0) ? censMeses.reduce((s,v,i)=>s+(totalMesa[i]>0?v:0),0) : 0;
+  // % escrutat (criteri del Pau): cada mesa = vots comptats / vots emesos a les 20 h (màx. 100%);
+  // una mesa sense "Vots 20h" compta 0%, encara que ja tingui vots. El total és la mitjana de les meses
+  // (cada mesa pesa igual: 12,5% amb 8 meses).
+  const v20Mesa = perMesa("Vots 20h");
+  const fracMesa = totalMesa.map((t,i)=> v20Mesa[i]>0 ? Math.min(1, t / v20Mesa[i]) : 0);
+  const escrutat = meses ? fracMesa.reduce((s,v)=>s+v,0) / meses : escFulla;
+  const mesesComptades = fracMesa.filter(v=>v>=1).length;          // meses acabades
+  return { escrutat: Math.min(1,Math.max(0,escrutat)), partits, blancs, nuls, meses, mesesComptades, cens, censComptat,
+           v12:val("Vots 12h"), v18:val("Vots 18h"), v20:val("Vots 20h"), allV20: v20Mesa.length>0 && v20Mesa.every(v=>v>0),
+           missing: Object.keys(CONFIG.partits).filter(k=>!noms.includes(k)) };
+}
+
+
+function fakeData(d){ // ?demo : omple la fulla buida amb números inventats per veure com queda
+  demoStep = Math.min(d.meses, demoStep+1);
+  const f = demoStep/d.meses, base={ "PSC-PSOE":790,"ERC":505,"JxCAT":452,"Comuns-FA":352,"Alhora":96,"PP":214,"VOX":181,"Partit Comunista":14,"SALF":22,"Frente Obrero":9,"Democracia sXXI":5 };
+  d.partits.forEach(p=>p.v=Math.round((base[p.key]||0)*f*(0.9+0.2*Math.sin(p.v23||7))));
+  d.blancs=Math.round(38*f); d.nuls=Math.round(23*f); d.mesesComptades=demoStep; d.escrutat=f; d.v20=2790; d.allV20=true;
+  return d;
+}
+
+
+async function fetchSheet(url){
+  const res = await fetch(url + "&_=" + Date.now(), {cache:"no-store"});
+  if(!res.ok) throw new Error(res.status);
+  const txt = await res.text();
+  if(/^\s*</.test(txt)) throw new Error("resposta no és CSV");   // p. ex. pàgina d'error o d'inici de sessió
+  const d = readSheet(parseCSV(txt));
+  if(!d.partits.length) throw new Error("no s'han trobat partits");
+  return d;
+}
+
+const totalVots = d => d.partits.reduce((s,p)=>s+p.v,0) + d.blancs + d.nuls;
+
+/* ===================== Sobreimpressió ===================== */
+// Partits que surten sempre (pel nom EXACTE de la fulla). La resta, i qualsevol partit nou, va a «Altres».
+const PRINCIPALS = ["PSC-PSOE","ERC","JxCAT","Comuns-FA","Alhora","PP","VOX"];
+const params = new URLSearchParams(location.search);
+const DEMO = params.has("demo");
+const MODE = ["faldo","complet","ticker"].includes(params.get("modo")) ? params.get("modo") : "faldo";
+if (params.get("fons") === "1") document.body.classList.add("fons");
+let demoStep = 0, last = null;
+const fmt = n => n.toLocaleString("ca-ES");
+const pctTxt = (x) => (x*100).toLocaleString("ca-ES",{minimumFractionDigits:1,maximumFractionDigits:1});
+const pcHTML = (x, buit) => buit ? "–" : `${pctTxt(x)}<small>%</small>`;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const stage = document.getElementById("stage");
+
+// Escala l'escenari de 1920×1080 a la finestra (a OBS, a 1920×1080, queda a mida real)
+function fit(){ const s = Math.min(innerWidth/1920, innerHeight/1080);
+  stage.style.transform = `translate(${(innerWidth-1920*s)/2}px,${(innerHeight-1080*s)/2}px) scale(${s})`; }
+addEventListener("resize", fit); fit();
+
+function model(d){
+  const T = d.partits.reduce((s,p)=>s+p.v,0) + d.blancs;          // vots vàlids (candidatures + blancs)
+  const princ = d.partits.filter(p=>PRINCIPALS.includes(p.key)).map(p=>({...p}));
+  const resta = d.partits.filter(p=>!PRINCIPALS.includes(p.key));
+  princ.sort((a,b)=>b.v-a.v || (b.v23||0)-(a.v23||0));
+  const rows = [...princ, {key:"__altres", nom:"Altres", color:CONFIG.colorDefecte, v:resta.reduce((s,p)=>s+p.v,0), v23:null, alt:true}]
+    .map(r=>({...r, s: T ? r.v/T : 0, s23: r.v23!=null ? r.v23/CONFIG.valids2023 : null}));
+  const votants = T + d.nuls;
+  const part = d.allV20 ? d.v20/d.cens : (d.censComptat>0 && votants ? votants/d.censComptat : null);
+  const f = d.escrutat, final = f >= 0.9999;
+  return {rows, T, buit: T===0, f, final, part, meses:d.meses, acabades:d.mesesComptades,
+          maxS: Math.max(...rows.map(r=>r.s), 0.0001)};
+}
+const escTxt = m => `${pctTxt(m.f)}%`;
+const mesesTxt = m => `${m.acabades} de ${m.meses} meses acabades`;
+const logoHTML = `<img class="logo" src="logo-ona.png" alt="Ona Codinenca">`;
+
+// Crea (una vegada) i retorna l'element d'un partit, per poder animar-ne la posició quan canvia l'ordre
+function el(cont, key, cls, html){
+  let e = cont.querySelector(`[data-k="${CSS.escape(key)}"]`);
+  if (!e){ e = document.createElement("div"); e.className = cls; e.dataset.k = key; e.innerHTML = html; cont.appendChild(e); }
+  return e;
+}
+function prune(cont, keys){ cont.querySelectorAll("[data-k]").forEach(e=>{ if(!keys.includes(e.dataset.k)) e.remove(); }); }
+
+/* ---------- FALDÓ ---------- */
+function renderFaldo(m){
+  let box = document.getElementById("faldo");
+  if (!box){
+    stage.innerHTML = `<div id="faldo"><div class="cap"><div>${logoHTML}<div class="t">Eleccions al Congrés · 29N</div></div>
+      <div><div class="esc">Escrutat</div><div class="escN num"></div><div class="prog"><i></i></div></div></div><div class="cols"></div></div>`;
+    box = document.getElementById("faldo");
+  }
+  box.querySelector(".escN").textContent = escTxt(m);
+  box.querySelector(".prog i").style.width = (m.f*100)+"%";
+  const cols = box.querySelector(".cols"), w = cols.clientWidth / m.rows.length;
+  m.rows.forEach((r,i)=>{
+    const c = el(cols, r.key, "col", `<div class="str"></div><div class="nom ell"></div><div class="pc num"></div><div class="vt ell"></div><div class="bar"><i></i></div>`);
+    c.style.left = (i*w)+"px"; c.style.width = w+"px"; c.style.borderLeftWidth = i ? "1px" : "0";
+    c.querySelector(".str").style.background = r.color;
+    c.querySelector(".nom").textContent = r.nom;
+    c.querySelector(".pc").innerHTML = pcHTML(r.s, m.buit);
+    c.querySelector(".vt").textContent = m.buit ? (r.s23!=null ? `2023: ${pctTxt(r.s23)}%` : "") : `${fmt(r.v)} vots`;
+    const b = c.querySelector(".bar i"); b.style.background = r.color; b.style.width = (r.s/m.maxS*100)+"%";
+  });
+  prune(cols, m.rows.map(r=>r.key));
+}
+
+/* ---------- COMPLET ---------- */
+function renderComplet(m){
+  let box = document.getElementById("complet");
+  if (!box){
+    stage.innerHTML = `<div id="complet"><div class="cap">${logoHTML}<div class="tt"><div class="t1">Eleccions al Congrés 2026</div>
+      <div class="t2">Resultats a Sant Feliu de Codines</div></div><div class="esc"><div class="badge">PROVISIONAL</div>
+      <div class="escK">Escrutat</div><div class="escN num"></div><div class="escM"></div></div></div>
+      <div class="rows"></div><div class="peu"><span class="p1"></span><span>% sobre vots vàlids · 2023: eleccions del 23J</span></div></div>`;
+    box = document.getElementById("complet");
+  }
+  box.querySelector(".badge").style.display = m.final ? "none" : "";
+  box.querySelector(".escN").textContent = escTxt(m);
+  box.querySelector(".escM").textContent = mesesTxt(m);
+  box.querySelector(".p1").textContent = m.part!=null ? `Participació: ${pctTxt(m.part)}% (2023: ${pctTxt(CONFIG.participacio2023)}%)` : "";
+  const rows = box.querySelector(".rows"), h = Math.min(86, rows.clientHeight / m.rows.length);
+  m.rows.forEach((r,i)=>{
+    const e = el(rows, r.key, "row"+(r.alt?" alt":""), `<span class="sw"></span><span class="nom ell"></span><span class="bar"><i></i></span><span class="pc num"></span><span class="vt"></span><span class="r23"></span>`);
+    e.style.top = (i*h)+"px"; e.style.height = h+"px";
+    e.querySelector(".sw").style.background = r.color;
+    e.querySelector(".nom").textContent = r.nom;
+    const b = e.querySelector(".bar i"); b.style.background = r.color; b.style.width = (r.s/m.maxS*100)+"%";
+    e.querySelector(".pc").innerHTML = pcHTML(r.s, m.buit);
+    e.querySelector(".vt").textContent = m.buit ? "" : fmt(r.v);
+    e.querySelector(".r23").textContent = r.s23!=null ? `2023: ${pctTxt(r.s23)}%` : "";
+  });
+  prune(rows, m.rows.map(r=>r.key));
+}
+
+/* ---------- TICKER ---------- */
+let tickPending = null;
+function tickerItems(m){
+  return m.rows.map(r=>`<span class="it"><i style="background:${r.color}"></i>${esc(r.nom)} <span class="num">${m.buit ? "–" : pctTxt(r.s)+"%"}</span>`
+    + (m.buit ? "" : `<span class="vt">${fmt(r.v)} vots</span>`) + `</span>`).join("")
+    + `<span class="it"><span class="vt">${esc(mesesTxt(m))}${m.part!=null ? " · Participació "+pctTxt(m.part)+"%" : ""}</span></span>`;
+}
+function fillTrack(track, html){
+  track.classList.remove("anim"); track.innerHTML = `<span>${html}</span><span>${html}</span>`;
+  const half = track.scrollWidth/2; track.style.animationDuration = Math.max(20, half/110)+"s";   // ~110 px/s
+  void track.offsetWidth; track.classList.add("anim");
+}
+function renderTicker(m){
+  let box = document.getElementById("ticker");
+  const html = tickerItems(m);
+  if (!box){
+    stage.innerHTML = `<div id="ticker"><div class="cap">${logoHTML}<span class="esc"></span></div><div class="vp"><div class="track"></div></div></div>`;
+    box = document.getElementById("ticker");
+    const track = box.querySelector(".track");
+    // el text nou s'aplica en acabar cada volta, perquè no faci salts a mitja lectura
+    track.addEventListener("animationiteration", ()=>{ if (tickPending){ fillTrack(track, tickPending); tickPending = null; } });
+    fillTrack(track, html);
+  } else tickPending = html;
+  box.querySelector(".esc").textContent = `29N · ESCRUTAT ${escTxt(m)}`;
+}
+
+function render(){
+  if (!last) return;
+  const m = model(last);
+  ({faldo:renderFaldo, complet:renderComplet, ticker:renderTicker})[MODE](m);
+  stage.classList.add("on");
+}
+
+async function load(){
+  let d;
+  try{ d = await fetchSheet(CONFIG.csvViu); }
+  catch(e1){ try{ d = await fetchSheet(CONFIG.csvPublicat); if (last && totalVots(d) < totalVots(last)) return; }
+             catch(e2){ console.warn("No s'han pogut llegir les dades", e1, e2); return; } }   // es queda amb les darreres
+  if (DEMO) d = fakeData(d);
+  last = d; render();
+}
+// Espera les fonts perquè la primera pintada ja surti bé
+Promise.all([document.fonts.load("800 54px Bitter"), document.fonts.load("700 30px Inter")])
+  .catch(()=>{}).finally(()=>{ load(); setInterval(load, (DEMO?4:CONFIG.refreshSeconds)*1000); });
+</script>
+</body>
+</html>
