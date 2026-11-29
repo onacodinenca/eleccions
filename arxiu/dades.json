@@ -206,6 +206,10 @@
     {
       "date": "2024-06-09",
       "type": "Europees"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés"
     }
   ],
   "participation": [
@@ -537,6 +541,15 @@
       "source": "Ajuntament",
       "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
       "status": "publicat"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 58.3,
+      "source": "CatalunyaInfo (recopilació)",
+      "url": "https://www.catalunyainfo.com/ca/eleccions/sant-feliu-de-codines/",
+      "status": "font secundària"
     }
   ],
   "results": [
@@ -552,34 +565,34 @@
       "parties": [
         {
           "name": "Primàries Codines",
-          "votes": null,
+          "votes": 1182,
           "seats": 6
         },
         {
           "name": "Junts per Sant Feliu de Codines",
-          "votes": null,
+          "votes": 1012,
           "seats": 5
         },
         {
           "name": "PSC",
-          "votes": null,
+          "votes": 197,
           "seats": 1
         },
         {
           "name": "Junts per Catalunya",
-          "votes": null,
+          "votes": 192,
           "seats": 1
         },
         {
           "name": "ERC",
-          "votes": null,
+          "votes": 144,
           "seats": 0
         }
       ],
       "source": "Idescat",
       "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
-      "note": "El percentatge publicat per Idescat (56,7%) discrepa de votants/cens (57,26%); es mostra el valor calculat.",
-      "partyUrl": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-municipals-2023-primaries-primera-forca-amb-un-regidor-mes-que-junts-per-sant-feliu-de-codines-.html"
+      "note": "El percentatge publicat per Idescat (56,7%) discrepa de votants/cens (57,26%); es mostra el valor calculat. Vots per candidatura: recopilació CatalunyaInfo; regidors contrastats amb l'Ajuntament.",
+      "partyUrl": "https://www.catalunyainfo.com/ca/eleccions/sant-feliu-de-codines/"
     },
     {
       "date": "2019-05-26",
@@ -652,40 +665,35 @@
       "reported": 61.4,
       "parties": [
         {
-          "name": "PSC",
+          "name": "PSC-PM",
           "votes": 1708,
-          "seats": null
+          "seats": 10
         },
         {
           "name": "CiU",
           "votes": 408,
-          "seats": null
+          "seats": 2
+        },
+        {
+          "name": "SI",
+          "votes": 162,
+          "seats": 1
+        },
+        {
+          "name": "UPSF-Reagrupament-Ind-AM",
+          "votes": 89,
+          "seats": 0
         },
         {
           "name": "PP",
           "votes": 58,
-          "seats": null
-        },
-        {
-          "name": "IC",
-          "votes": 0,
-          "seats": null
-        },
-        {
-          "name": "ERC",
-          "votes": 89,
-          "seats": null
-        },
-        {
-          "name": "Altres candidatures",
-          "votes": 162,
-          "seats": null
+          "seats": 0
         }
       ],
       "source": "Idescat",
       "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
-      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. Dades de candidatures provisionals.",
-      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+      "note": "Candidatures i regidors: Ajuntament. Dades generals: Idescat.",
+      "partyUrl": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-les-eleccions-municipals-2011-a-sant-feliu-de-codines.html"
     },
     {
       "date": "2007-05-27",
@@ -698,40 +706,35 @@
       "reported": 62.1,
       "parties": [
         {
-          "name": "PSC",
+          "name": "PSC-PM",
           "votes": 1332,
-          "seats": null
+          "seats": 8
         },
         {
           "name": "CiU",
           "votes": 576,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 54,
-          "seats": null
-        },
-        {
-          "name": "IC",
-          "votes": 0,
-          "seats": null
+          "seats": 3
         },
         {
           "name": "ERC",
           "votes": 150,
-          "seats": null
+          "seats": 1
         },
         {
-          "name": "Altres candidatures",
+          "name": "ISF-FIC",
           "votes": 186,
-          "seats": null
+          "seats": 1
+        },
+        {
+          "name": "PP",
+          "votes": 54,
+          "seats": 0
         }
       ],
       "source": "Idescat",
       "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
-      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. ",
-      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+      "note": "Candidatures i regidors: Ajuntament. Dades generals: Idescat.",
+      "partyUrl": "https://www.santfeliudecodines.cat/actualitat/noticies/pladevall-sera-el-nou-alcalde.html"
     },
     {
       "date": "2003-05-25",
@@ -1477,6 +1480,55 @@
       "source": "Ajuntament",
       "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
       "note": "Comparativa de 2004 publicada el 2008; llista parcial."
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "census": 4834,
+      "voters": 2818,
+      "blank": 25,
+      "invalid": null,
+      "reported": 58.3,
+      "parties": [
+        {
+          "name": "PSC-PSOE",
+          "votes": 727,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 573,
+          "seats": null
+        },
+        {
+          "name": "JxCAT-JUNTS",
+          "votes": 485,
+          "seats": null
+        },
+        {
+          "name": "SUMAR-ECP",
+          "votes": 433,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 180,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 154,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 212,
+          "seats": null
+        }
+      ],
+      "source": "CatalunyaInfo (recopilació)",
+      "url": "https://www.catalunyainfo.com/ca/eleccions/sant-feliu-de-codines/",
+      "note": "Font secundària; candidatures minoritàries agrupades. No es calculen percentatges de vot vàlid fins a contrastar els nuls. L'Ajuntament publica 58,2% de participació provisional."
     }
   ],
   "archive": [
@@ -1491,6 +1543,18 @@
       "date": "2023-05-29",
       "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-municipals-2023-primaries-primera-forca-amb-un-regidor-mes-que-junts-per-sant-feliu-de-codines-.html",
       "source": "Ajuntament"
+    },
+    {
+      "date": "2023-07-24",
+      "title": "Eleccions generals 23J 2023",
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-eleccions-generals-del-23-de-juliol-el-psc-millora-resultats-a-sant-feliu-de-codines.html"
+    },
+    {
+      "date": "2007-05-28",
+      "title": "Cobertura de les municipals de 2007 per Ona Codinenca",
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/pladevall-sera-el-nou-alcalde.html"
     }
   ]
 }
