@@ -712,6 +712,60 @@
       "source": "VotoMunicipal",
       "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
       "status": "publicat · arrodonit"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 76.87,
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/generales/1986/congreso/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "calculat"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 84.09,
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/generales/1986/congreso/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "calculat"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 77.1,
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/generales/1993/congreso/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "calculat"
+    },
+    {
+      "date": "1989-10-29",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 69.32,
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/generales/1993/congreso/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "calculat"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "time": "final",
+      "percent": 53.3,
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/europeas/1994/espana/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "calculat"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "time": "final",
+      "percent": 49.49,
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/europeas/1994/espana/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "calculat"
     }
   ],
   "results": [
@@ -948,6 +1002,80 @@
       "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
       "note": "",
       "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "census": 4834,
+      "voters": 2818,
+      "blank": 25,
+      "invalid": 29,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 727,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 573,
+          "seats": null
+        },
+        {
+          "name": "Junts",
+          "votes": 485,
+          "seats": null
+        },
+        {
+          "name": "Sumar",
+          "votes": 433,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 180,
+          "seats": null
+        },
+        {
+          "name": "Vox",
+          "votes": 154,
+          "seats": null
+        },
+        {
+          "name": "CUP",
+          "votes": 128,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 36,
+          "seats": null
+        },
+        {
+          "name": "PDeCAT",
+          "votes": 32,
+          "seats": null
+        },
+        {
+          "name": "FO",
+          "votes": 8,
+          "seats": null
+        },
+        {
+          "name": "PCTC",
+          "votes": 7,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "VotoMunicipal",
+      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
+      "status": "font secundària",
+      "note": "Vot resident; recomptes publicats."
     },
     {
       "date": "2023-05-28",
@@ -1284,6 +1412,45 @@
       "status": "pendent de verificació directa de la font"
     },
     {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "census": 4621,
+      "voters": 3023,
+      "blank": 23,
+      "invalid": 24,
+      "parties": [
+        {
+          "name": "Junts",
+          "votes": 1205,
+          "seats": 6
+        },
+        {
+          "name": "Primàries Codines",
+          "votes": 1106,
+          "seats": 5
+        },
+        {
+          "name": "ERC",
+          "votes": 400,
+          "seats": 1
+        },
+        {
+          "name": "PSC",
+          "votes": 262,
+          "seats": 1
+        },
+        {
+          "name": "CIRC",
+          "votes": 3,
+          "seats": 0
+        }
+      ],
+      "source": "Civinauta (recopilació electoral)",
+      "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
+      "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
+      "status": "font secundària"
+    },
+    {
       "date": "2019-04-28",
       "type": "Congrés",
       "census": 4584,
@@ -1614,6 +1781,50 @@
       "status": "pendent de verificació directa de la font"
     },
     {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "census": 4286,
+      "voters": 2653,
+      "blank": 45,
+      "invalid": 23,
+      "parties": [
+        {
+          "name": "Junts per SFC",
+          "votes": 1432,
+          "seats": 8
+        },
+        {
+          "name": "CiU",
+          "votes": 539,
+          "seats": 3
+        },
+        {
+          "name": "ERC",
+          "votes": 290,
+          "seats": 1
+        },
+        {
+          "name": "PSC",
+          "votes": 252,
+          "seats": 1
+        },
+        {
+          "name": "PP",
+          "votes": 39,
+          "seats": 0
+        },
+        {
+          "name": "SI",
+          "votes": 33,
+          "seats": 0
+        }
+      ],
+      "source": "Civinauta (recopilació electoral)",
+      "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
+      "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
+      "status": "font secundària"
+    },
+    {
       "date": "2014-05-25",
       "type": "Europees",
       "census": 4220,
@@ -1800,6 +2011,45 @@
       "status": "pendent de verificació directa de la font"
     },
     {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "census": 4150,
+      "voters": 2558,
+      "blank": 70,
+      "invalid": 53,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 1708,
+          "seats": 10
+        },
+        {
+          "name": "CiU",
+          "votes": 418,
+          "seats": 2
+        },
+        {
+          "name": "SI",
+          "votes": 162,
+          "seats": 1
+        },
+        {
+          "name": "ERC",
+          "votes": 89,
+          "seats": 0
+        },
+        {
+          "name": "PP",
+          "votes": 58,
+          "seats": 0
+        }
+      ],
+      "source": "Civinauta (recopilació electoral)",
+      "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
+      "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
+      "status": "font secundària"
+    },
+    {
       "date": "2009-06-07",
       "type": "Europees",
       "census": 3943,
@@ -1883,6 +2133,45 @@
       "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
       "note": "Només les candidatures publicades; llista parcial. Recompte no quadrat: diferència de 57 vots.",
       "status": "pendent de contrast"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals",
+      "census": 3921,
+      "voters": 2436,
+      "blank": 80,
+      "invalid": 58,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 1332,
+          "seats": 8
+        },
+        {
+          "name": "CiU",
+          "votes": 576,
+          "seats": 3
+        },
+        {
+          "name": "ISF-FIC",
+          "votes": 186,
+          "seats": 1
+        },
+        {
+          "name": "ERC",
+          "votes": 150,
+          "seats": 1
+        },
+        {
+          "name": "PP",
+          "votes": 54,
+          "seats": 0
+        }
+      ],
+      "source": "Civinauta (recopilació electoral)",
+      "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
+      "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
+      "status": "font secundària"
     },
     {
       "date": "2006-11-01",
@@ -2009,167 +2298,6 @@
       "status": "pendent de verificació directa de la font"
     },
     {
-      "date": "2019-05-26",
-      "type": "Municipals",
-      "census": 4621,
-      "voters": 3023,
-      "blank": 23,
-      "invalid": 24,
-      "parties": [
-        {
-          "name": "Junts",
-          "votes": 1205,
-          "seats": 6
-        },
-        {
-          "name": "Primàries Codines",
-          "votes": 1106,
-          "seats": 5
-        },
-        {
-          "name": "ERC",
-          "votes": 400,
-          "seats": 1
-        },
-        {
-          "name": "PSC",
-          "votes": 262,
-          "seats": 1
-        },
-        {
-          "name": "CIRC",
-          "votes": 3,
-          "seats": 0
-        }
-      ],
-      "source": "Civinauta (recopilació electoral)",
-      "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
-      "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
-      "status": "font secundària"
-    },
-    {
-      "date": "2015-05-24",
-      "type": "Municipals",
-      "census": 4286,
-      "voters": 2653,
-      "blank": 45,
-      "invalid": 23,
-      "parties": [
-        {
-          "name": "Junts per SFC",
-          "votes": 1432,
-          "seats": 8
-        },
-        {
-          "name": "CiU",
-          "votes": 539,
-          "seats": 3
-        },
-        {
-          "name": "ERC",
-          "votes": 290,
-          "seats": 1
-        },
-        {
-          "name": "PSC",
-          "votes": 252,
-          "seats": 1
-        },
-        {
-          "name": "PP",
-          "votes": 39,
-          "seats": 0
-        },
-        {
-          "name": "SI",
-          "votes": 33,
-          "seats": 0
-        }
-      ],
-      "source": "Civinauta (recopilació electoral)",
-      "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
-      "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
-      "status": "font secundària"
-    },
-    {
-      "date": "2011-05-22",
-      "type": "Municipals",
-      "census": 4150,
-      "voters": 2558,
-      "blank": 70,
-      "invalid": 53,
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 1708,
-          "seats": 10
-        },
-        {
-          "name": "CiU",
-          "votes": 418,
-          "seats": 2
-        },
-        {
-          "name": "SI",
-          "votes": 162,
-          "seats": 1
-        },
-        {
-          "name": "ERC",
-          "votes": 89,
-          "seats": 0
-        },
-        {
-          "name": "PP",
-          "votes": 58,
-          "seats": 0
-        }
-      ],
-      "source": "Civinauta (recopilació electoral)",
-      "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
-      "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
-      "status": "font secundària"
-    },
-    {
-      "date": "2007-05-27",
-      "type": "Municipals",
-      "census": 3921,
-      "voters": 2436,
-      "blank": 80,
-      "invalid": 58,
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 1332,
-          "seats": 8
-        },
-        {
-          "name": "CiU",
-          "votes": 576,
-          "seats": 3
-        },
-        {
-          "name": "ISF-FIC",
-          "votes": 186,
-          "seats": 1
-        },
-        {
-          "name": "ERC",
-          "votes": 150,
-          "seats": 1
-        },
-        {
-          "name": "PP",
-          "votes": 54,
-          "seats": 0
-        }
-      ],
-      "source": "Civinauta (recopilació electoral)",
-      "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
-      "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
-      "status": "font secundària"
-    },
-    {
       "date": "2003-05-25",
       "type": "Municipals",
       "census": 3754,
@@ -2206,6 +2334,16 @@
       "source": "Civinauta (recopilació electoral)",
       "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
       "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
+      "status": "font secundària"
+    },
+    {
+      "date": "2000-03-12",
+      "type": "Congrés",
+      "reported": 63.5,
+      "parties": [],
+      "source": "VotoMunicipal (recopilació del Ministeri)",
+      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
+      "note": "Participació final arrodonida; vots per candidatura pendents.",
       "status": "font secundària"
     },
     {
@@ -2258,6 +2396,16 @@
       "status": "font secundària"
     },
     {
+      "date": "1996-03-03",
+      "type": "Congrés",
+      "reported": 75.6,
+      "parties": [],
+      "source": "VotoMunicipal (recopilació del Ministeri)",
+      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
+      "note": "Participació final arrodonida; vots per candidatura pendents.",
+      "status": "font secundària"
+    },
+    {
       "date": "1995-05-28",
       "type": "Municipals",
       "census": 3222,
@@ -2302,6 +2450,194 @@
       "status": "font secundària"
     },
     {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "census": 3120,
+      "voters": 1663,
+      "blank": 30,
+      "invalid": 13,
+      "parties": [
+        {
+          "name": "CIU",
+          "votes": 720,
+          "seats": null
+        },
+        {
+          "name": "PSOE",
+          "votes": 255,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 243,
+          "seats": null
+        },
+        {
+          "name": "PEP",
+          "votes": 197,
+          "seats": null
+        },
+        {
+          "name": "IU",
+          "votes": 158,
+          "seats": null
+        },
+        {
+          "name": "CEC",
+          "votes": 10,
+          "seats": null
+        },
+        {
+          "name": "RUIZ-MATEOS",
+          "votes": 8,
+          "seats": null
+        },
+        {
+          "name": "FORO Y CDS",
+          "votes": 7,
+          "seats": null
+        },
+        {
+          "name": "GV",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "CPNT",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "JYB",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "HB",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "BNG",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PCPE",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PAS",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "EU",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "FE-JONS",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "CTC",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "PH",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/europeas/1994/espana/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "recompte quadrat",
+      "note": "Recompte contrastat amb la taula publicada."
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "census": 2983,
+      "voters": 2300,
+      "blank": 10,
+      "invalid": 17,
+      "parties": [
+        {
+          "name": "CIU",
+          "votes": 1105,
+          "seats": null
+        },
+        {
+          "name": "PSOE",
+          "votes": 443,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 358,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 219,
+          "seats": null
+        },
+        {
+          "name": "IU",
+          "votes": 113,
+          "seats": null
+        },
+        {
+          "name": "VERDES",
+          "votes": 12,
+          "seats": null
+        },
+        {
+          "name": "PEC-VERDE",
+          "votes": 7,
+          "seats": null
+        },
+        {
+          "name": "CDS",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "LE",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "PST",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "ARM-ADE",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "POR",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "FE (A)",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/generales/1993/congreso/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "recompte quadrat",
+      "note": "Recompte contrastat amb la taula publicada."
+    },
+    {
       "date": "1991-05-26",
       "type": "Municipals",
       "census": 2842,
@@ -2331,6 +2667,129 @@
       "status": "font secundària"
     },
     {
+      "date": "1989-10-29",
+      "type": "Congrés",
+      "census": 2715,
+      "voters": 1882,
+      "blank": 14,
+      "invalid": 6,
+      "parties": [
+        {
+          "name": "CIU",
+          "votes": 943,
+          "seats": null
+        },
+        {
+          "name": "PSOE",
+          "votes": 343,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 205,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 66,
+          "seats": null
+        },
+        {
+          "name": "IU",
+          "votes": 170,
+          "seats": null
+        },
+        {
+          "name": "CDS",
+          "votes": 34,
+          "seats": null
+        },
+        {
+          "name": "PST",
+          "votes": 2,
+          "seats": null
+        }
+      ],
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/generales/1993/congreso/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "llista parcial",
+      "note": "La font comparativa no mostra totes les candidatures: resten 99 vots sense desglossar."
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "census": 2665,
+      "voters": 1319,
+      "blank": 5,
+      "invalid": 14,
+      "parties": [
+        {
+          "name": "CIU",
+          "votes": 602,
+          "seats": null
+        },
+        {
+          "name": "PSOE",
+          "votes": 188,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 122,
+          "seats": null
+        },
+        {
+          "name": "PEP",
+          "votes": 65,
+          "seats": null
+        },
+        {
+          "name": "IU",
+          "votes": 150,
+          "seats": null
+        },
+        {
+          "name": "RUIZ-MATEOS",
+          "votes": 55,
+          "seats": null
+        },
+        {
+          "name": "HB",
+          "votes": 9,
+          "seats": null
+        },
+        {
+          "name": "BNG",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "FE-JONS",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "PH",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "CN",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "PCAR",
+          "votes": 0,
+          "seats": null
+        }
+      ],
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/europeas/1994/espana/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "llista parcial",
+      "note": "La font comparativa no mostra totes les candidatures: resten 103 vots sense desglossar."
+    },
+    {
       "date": "1987-06-10",
       "type": "Municipals",
       "census": 2616,
@@ -2358,6 +2817,110 @@
       "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
       "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
       "status": "font secundària"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "census": 2572,
+      "voters": 1977,
+      "blank": 7,
+      "invalid": 16,
+      "parties": [
+        {
+          "name": "CIU",
+          "votes": 1005,
+          "seats": null
+        },
+        {
+          "name": "PSOE",
+          "votes": 452,
+          "seats": null
+        },
+        {
+          "name": "AP-PDP-PL",
+          "votes": 259,
+          "seats": null
+        },
+        {
+          "name": "IU",
+          "votes": 84,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 65,
+          "seats": null
+        },
+        {
+          "name": "CDS",
+          "votes": 32,
+          "seats": null
+        },
+        {
+          "name": "PCC",
+          "votes": 18,
+          "seats": null
+        },
+        {
+          "name": "VERDE",
+          "votes": 14,
+          "seats": null
+        },
+        {
+          "name": "AV",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "MUC",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "PSDC",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "UCE",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "UPR",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PST",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "POSI",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "PORE",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "PED",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "PROV",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/generales/1986/congreso/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "recompte quadrat",
+      "note": "Recompte contrastat amb la taula publicada."
     },
     {
       "date": "1983-05-08",
@@ -2392,6 +2955,55 @@
       "url": "https://www.civinauta.com/municipios/barcelona/sant-feliu-de-codines",
       "note": "Recomptes i regidors de la mateixa font; pot diferir d'Idescat.",
       "status": "font secundària"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés",
+      "census": 2482,
+      "voters": 2087,
+      "blank": 11,
+      "invalid": 48,
+      "parties": [
+        {
+          "name": "CIU",
+          "votes": 787,
+          "seats": null
+        },
+        {
+          "name": "PSOE",
+          "votes": 474,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 124,
+          "seats": null
+        },
+        {
+          "name": "CDS",
+          "votes": 14,
+          "seats": null
+        },
+        {
+          "name": "PCC",
+          "votes": 11,
+          "seats": null
+        },
+        {
+          "name": "UCE",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "PST",
+          "votes": 3,
+          "seats": null
+        }
+      ],
+      "source": "Público · hemeroteca electoral",
+      "url": "https://www.publico.es/resultados-elecciones/generales/1986/congreso/catalunya/barcelona/sant-feliu-de-codines",
+      "status": "llista parcial",
+      "note": "La font comparativa no mostra totes les candidatures: resten 614 vots sense desglossar."
     },
     {
       "date": "1979-04-03",
@@ -2431,66 +3043,6 @@
       "date": "1979-03-01",
       "type": "Congrés",
       "reported": 76,
-      "parties": [],
-      "source": "VotoMunicipal (recopilació del Ministeri)",
-      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
-      "note": "Participació final arrodonida; vots per candidatura pendents.",
-      "status": "font secundària"
-    },
-    {
-      "date": "1982-10-28",
-      "type": "Congrés",
-      "reported": 84.1,
-      "parties": [],
-      "source": "VotoMunicipal (recopilació del Ministeri)",
-      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
-      "note": "Participació final arrodonida; vots per candidatura pendents.",
-      "status": "font secundària"
-    },
-    {
-      "date": "1986-06-22",
-      "type": "Congrés",
-      "reported": 76.9,
-      "parties": [],
-      "source": "VotoMunicipal (recopilació del Ministeri)",
-      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
-      "note": "Participació final arrodonida; vots per candidatura pendents.",
-      "status": "font secundària"
-    },
-    {
-      "date": "1989-10-29",
-      "type": "Congrés",
-      "reported": 69.3,
-      "parties": [],
-      "source": "VotoMunicipal (recopilació del Ministeri)",
-      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
-      "note": "Participació final arrodonida; vots per candidatura pendents.",
-      "status": "font secundària"
-    },
-    {
-      "date": "1993-06-06",
-      "type": "Congrés",
-      "reported": 77.1,
-      "parties": [],
-      "source": "VotoMunicipal (recopilació del Ministeri)",
-      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
-      "note": "Participació final arrodonida; vots per candidatura pendents.",
-      "status": "font secundària"
-    },
-    {
-      "date": "1996-03-03",
-      "type": "Congrés",
-      "reported": 75.6,
-      "parties": [],
-      "source": "VotoMunicipal (recopilació del Ministeri)",
-      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
-      "note": "Participació final arrodonida; vots per candidatura pendents.",
-      "status": "font secundària"
-    },
-    {
-      "date": "2000-03-12",
-      "type": "Congrés",
-      "reported": 63.5,
       "parties": [],
       "source": "VotoMunicipal (recopilació del Ministeri)",
       "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
@@ -2584,80 +3136,6 @@
       "source": "Público",
       "url": "https://www.publico.es/resultados-elecciones/generales/1977/congreso/catalunya/barcelona/sant-feliu-de-codines",
       "status": "font secundària"
-    },
-    {
-      "date": "2023-07-23",
-      "type": "Congrés",
-      "census": 4834,
-      "voters": 2818,
-      "blank": 25,
-      "invalid": 29,
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 727,
-          "seats": null
-        },
-        {
-          "name": "ERC",
-          "votes": 573,
-          "seats": null
-        },
-        {
-          "name": "Junts",
-          "votes": 485,
-          "seats": null
-        },
-        {
-          "name": "Sumar",
-          "votes": 433,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 180,
-          "seats": null
-        },
-        {
-          "name": "Vox",
-          "votes": 154,
-          "seats": null
-        },
-        {
-          "name": "CUP",
-          "votes": 128,
-          "seats": null
-        },
-        {
-          "name": "PACMA",
-          "votes": 36,
-          "seats": null
-        },
-        {
-          "name": "PDeCAT",
-          "votes": 32,
-          "seats": null
-        },
-        {
-          "name": "FO",
-          "votes": 8,
-          "seats": null
-        },
-        {
-          "name": "PCTC",
-          "votes": 7,
-          "seats": null
-        },
-        {
-          "name": "RECORTES CERO",
-          "votes": 1,
-          "seats": null
-        }
-      ],
-      "source": "VotoMunicipal",
-      "url": "https://votomunicipal.es/barcelona/sant-feliu-de-codines/",
-      "status": "font secundària",
-      "note": "Vot resident; recomptes publicats."
     }
   ],
   "archive": [
