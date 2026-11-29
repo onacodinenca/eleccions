@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "municipality": "Sant Feliu de Codines",
-  "note": "Inventari inicial; les fitxes incorporen dades publicades i pròpies amb font. Les absències no equivalen a zero.",
+  "note": "Arxiu en construcció. Fitxes consolidades de versions prèvies; les dades no s'han verificat totes directament amb les fonts originals.",
   "elections": [
     {
       "date": "1977-06-15",
@@ -214,44 +214,189 @@
   ],
   "participation": [
     {
-      "date": "2011-05-22",
-      "type": "Municipals",
+      "date": "2024-06-09",
+      "type": "Europees",
+      "time": "final",
+      "percent": 36.33,
+      "source": "El País / Periódico de Ibiza (recopilació electoral)",
+      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
       "time": "13:00",
-      "percent": 30.75,
-      "source": "Ona Codinenca / Ton Falqués",
+      "percent": 23.59,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "time": "18:00",
+      "percent": 41.05,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 52.66,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 58.3,
+      "source": "CatalunyaInfo (recopilació)",
+      "url": "https://www.catalunyainfo.com/ca/eleccions/sant-feliu-de-codines/",
+      "status": "font secundària"
+    },
+    {
+      "date": "2023-05-28",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 57.26,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "calculat; discrepància amb percentatge publicat"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "time": "13:00",
+      "percent": 18.09,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "time": "18:00",
+      "percent": 42.68,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 50.82,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 50.83,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-eleccions-14f-a-sant-feliu-de-codines-junts-per-catalunya-repeteix-victoria-tot-i-perdre-suport.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 69.53,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2019/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 65.42,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "time": "final",
+      "percent": 64.64,
+      "source": "El País (recopilació electoral)",
+      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 75.37,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2019-28A/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "time": "13:00",
+      "percent": 33,
+      "source": "Ona Codinenca",
+      "status": "estimat"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "time": "17:00",
+      "percent": 56,
+      "source": "Ona Codinenca",
       "status": "propi"
     },
     {
-      "date": "2011-05-22",
-      "type": "Municipals",
-      "time": "17:30",
-      "percent": 44.72,
-      "source": "Ton Falqués",
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 80.16,
+      "source": "Ona Codinenca",
       "status": "propi"
     },
     {
-      "date": "2011-05-22",
-      "type": "Municipals",
-      "time": null,
-      "percent": 49.29,
-      "source": "Ton Falqués",
-      "status": "hora desconeguda"
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 80.16,
+      "source": "Generalitat · resultats definitius",
+      "url": "https://gencat.cat/economia/resultats-parlament2017/09AU/DAU0908921099.htm?lang=ca",
+      "status": "calculat a partir de recomptes publicats"
     },
     {
-      "date": "2011-11-20",
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 60.61,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2016/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2015-12-20",
       "type": "Congrés",
       "time": null,
-      "percent": 61.83,
+      "percent": 70.95,
       "source": "Ona Codinenca",
       "status": "hora desconeguda"
     },
     {
-      "date": "2012-11-25",
-      "type": "Parlament",
-      "time": null,
-      "percent": 68.7,
-      "source": "Ona Codinenca",
-      "status": "hora desconeguda"
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 65.76,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2015/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
     },
     {
       "date": "2015-09-27",
@@ -286,54 +431,13 @@
       "status": "propi"
     },
     {
-      "date": "2015-12-20",
-      "type": "Congrés",
-      "time": null,
-      "percent": 70.95,
-      "source": "Ona Codinenca",
-      "status": "hora desconeguda"
-    },
-    {
-      "date": "2017-12-21",
-      "type": "Parlament",
-      "time": "13:00",
-      "percent": 33,
-      "source": "Ona Codinenca",
-      "status": "estimat"
-    },
-    {
-      "date": "2017-12-21",
-      "type": "Parlament",
-      "time": "17:00",
-      "percent": 56,
-      "source": "Ona Codinenca",
-      "status": "propi"
-    },
-    {
-      "date": "2017-12-21",
+      "date": "2015-09-27",
       "type": "Parlament",
       "time": "final",
-      "percent": 80.16,
-      "source": "Ona Codinenca",
-      "status": "propi"
-    },
-    {
-      "date": "2023-05-28",
-      "type": "Municipals",
-      "time": "final",
-      "percent": 57.26,
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
-      "status": "calculat; discrepància amb percentatge publicat"
-    },
-    {
-      "date": "2019-05-26",
-      "type": "Municipals",
-      "time": "final",
-      "percent": 65.42,
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
-      "status": "oficial · calculat"
+      "percent": 76.91,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/6841-resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
+      "status": "publicat"
     },
     {
       "date": "2015-05-24",
@@ -345,6 +449,73 @@
       "status": "oficial · calculat"
     },
     {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "time": "final",
+      "percent": 46.54,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-les-eleccions-al-parlament-europeu-a-sant-feliu-de-codines.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "time": null,
+      "percent": 68.7,
+      "source": "Ona Codinenca",
+      "status": "hora desconeguda"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 69.51,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
+      "status": "publicat"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "time": null,
+      "percent": 61.83,
+      "source": "Ona Codinenca",
+      "status": "hora desconeguda"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 63.72,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2011/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "time": "13:00",
+      "percent": 30.75,
+      "source": "Ona Codinenca / Ton Falqués",
+      "status": "propi"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "time": "17:30",
+      "percent": 44.72,
+      "source": "Ton Falqués",
+      "status": "propi"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "time": null,
+      "percent": 49.29,
+      "source": "Ton Falqués",
+      "status": "hora desconeguda"
+    },
+    {
       "date": "2011-05-22",
       "type": "Municipals",
       "time": "final",
@@ -354,6 +525,24 @@
       "status": "oficial · calculat"
     },
     {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "time": "final",
+      "percent": 35.99,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-al-parlament-europeu-2009-celebrades-el-7-de-juny.html",
+      "status": "publicat"
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 69.41,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
+      "status": "publicat"
+    },
+    {
       "date": "2007-05-27",
       "type": "Municipals",
       "time": "final",
@@ -361,6 +550,33 @@
       "source": "Idescat",
       "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
       "status": "oficial · calculat"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 58.38,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-eleccions-al-parlament-de-catalunya-2006.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "time": "final",
+      "percent": 39.96,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-les-eleccions-al-parlament-europeu.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 76.75,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
+      "status": "publicat"
     },
     {
       "date": "2003-05-25",
@@ -424,1151 +640,9 @@
       "source": "Idescat",
       "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
       "status": "oficial · calculat"
-    },
-    {
-      "date": "2024-05-12",
-      "type": "Parlament",
-      "time": "13:00",
-      "percent": 23.59,
-      "source": "Ajuntament / Ona Codinenca",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2024-05-12",
-      "type": "Parlament",
-      "time": "18:00",
-      "percent": 41.05,
-      "source": "Ajuntament / Ona Codinenca",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2024-05-12",
-      "type": "Parlament",
-      "time": "final",
-      "percent": 52.66,
-      "source": "Ajuntament / Ona Codinenca",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2021-02-14",
-      "type": "Parlament",
-      "time": "13:00",
-      "percent": 18.09,
-      "source": "Ajuntament / Ona Codinenca",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2021-02-14",
-      "type": "Parlament",
-      "time": "18:00",
-      "percent": 42.68,
-      "source": "Ajuntament / Ona Codinenca",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2021-02-14",
-      "type": "Parlament",
-      "time": "final",
-      "percent": 50.82,
-      "source": "Ajuntament / Ona Codinenca",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2006-11-01",
-      "type": "Parlament",
-      "time": "final",
-      "percent": 58.38,
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-eleccions-al-parlament-de-catalunya-2006.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2015-09-27",
-      "type": "Parlament",
-      "time": "final",
-      "percent": 76.91,
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/6841-resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
-      "status": "publicat"
-    },
-    {
-      "date": "2012-11-25",
-      "type": "Parlament",
-      "time": "final",
-      "percent": 69.51,
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
-      "status": "publicat"
-    },
-    {
-      "date": "2014-05-25",
-      "type": "Europees",
-      "time": "final",
-      "percent": 46.54,
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-les-eleccions-al-parlament-europeu-a-sant-feliu-de-codines.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2009-06-07",
-      "type": "Europees",
-      "time": "final",
-      "percent": 35.99,
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-al-parlament-europeu-2009-celebrades-el-7-de-juny.html",
-      "status": "publicat"
-    },
-    {
-      "date": "2008-03-09",
-      "type": "Congrés",
-      "time": "final",
-      "percent": 69.41,
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2004-03-14",
-      "type": "Congrés",
-      "time": "final",
-      "percent": 76.75,
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
-      "status": "publicat"
-    },
-    {
-      "date": "2023-07-23",
-      "type": "Congrés",
-      "time": "final",
-      "percent": 58.3,
-      "source": "CatalunyaInfo (recopilació)",
-      "url": "https://www.catalunyainfo.com/ca/eleccions/sant-feliu-de-codines/",
-      "status": "font secundària"
-    },
-    {
-      "date": "2011-11-20",
-      "type": "Congrés",
-      "time": "final",
-      "percent": 63.72,
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2011/generales/congreso/09/08/210.html",
-      "status": "calculat a partir de recomptes publicats"
-    },
-    {
-      "date": "2015-12-20",
-      "type": "Congrés",
-      "time": "final",
-      "percent": 65.76,
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2015/generales/congreso/09/08/210.html",
-      "status": "calculat a partir de recomptes publicats"
-    },
-    {
-      "date": "2016-06-26",
-      "type": "Congrés",
-      "time": "final",
-      "percent": 60.61,
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2016/generales/congreso/09/08/210.html",
-      "status": "calculat a partir de recomptes publicats"
-    },
-    {
-      "date": "2019-04-28",
-      "type": "Congrés",
-      "time": "final",
-      "percent": 75.37,
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2019-28A/generales/congreso/09/08/210.html",
-      "status": "calculat a partir de recomptes publicats"
-    },
-    {
-      "date": "2019-11-10",
-      "type": "Congrés",
-      "time": "final",
-      "percent": 69.53,
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2019/generales/congreso/09/08/210.html",
-      "status": "calculat a partir de recomptes publicats"
-    },
-    {
-      "date": "2017-12-21",
-      "type": "Parlament",
-      "time": "final",
-      "percent": 80.16,
-      "source": "Generalitat · resultats definitius",
-      "url": "https://gencat.cat/economia/resultats-parlament2017/09AU/DAU0908921099.htm?lang=ca",
-      "status": "calculat a partir de recomptes publicats"
-    },
-    {
-      "date": "2021-02-14",
-      "type": "Parlament",
-      "time": "final",
-      "percent": 50.83,
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-eleccions-14f-a-sant-feliu-de-codines-junts-per-catalunya-repeteix-victoria-tot-i-perdre-suport.html",
-      "status": "calculat a partir de recomptes publicats"
-    },
-    {
-      "date": "2004-06-13",
-      "type": "Europees",
-      "time": "final",
-      "percent": 39.96,
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-les-eleccions-al-parlament-europeu.html",
-      "status": "calculat a partir de recomptes publicats"
-    },
-    {
-      "date": "2019-05-26",
-      "type": "Europees",
-      "time": "final",
-      "percent": 64.64,
-      "source": "El País (recopilació electoral)",
-      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
-      "status": "calculat a partir de recomptes publicats"
-    },
-    {
-      "date": "2024-06-09",
-      "type": "Europees",
-      "time": "final",
-      "percent": 36.33,
-      "source": "El País / Periódico de Ibiza (recopilació electoral)",
-      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
-      "status": "calculat a partir de recomptes publicats"
     }
   ],
   "results": [
-    {
-      "date": "2011-05-22",
-      "type": "Municipals",
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
-      "status": "provisional",
-      "note": "Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 1708
-        },
-        {
-          "name": "CiU",
-          "votes": 408
-        },
-        {
-          "name": "PP",
-          "votes": 58
-        },
-        {
-          "name": "ERC",
-          "votes": 89
-        },
-        {
-          "name": "Altres candidatures",
-          "votes": 162
-        }
-      ]
-    },
-    {
-      "date": "2007-05-27",
-      "type": "Municipals",
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
-      "status": "oficial",
-      "note": "Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 1332
-        },
-        {
-          "name": "CiU",
-          "votes": 576
-        },
-        {
-          "name": "PP",
-          "votes": 54
-        },
-        {
-          "name": "ERC",
-          "votes": 150
-        },
-        {
-          "name": "Altres candidatures",
-          "votes": 186
-        }
-      ]
-    },
-    {
-      "date": "2003-05-25",
-      "type": "Municipals",
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
-      "status": "oficial",
-      "note": "Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 454
-        },
-        {
-          "name": "CiU",
-          "votes": 1071
-        },
-        {
-          "name": "PP",
-          "votes": 65
-        },
-        {
-          "name": "ERC",
-          "votes": 273
-        },
-        {
-          "name": "Altres candidatures",
-          "votes": 413
-        }
-      ]
-    },
-    {
-      "date": "1999-06-13",
-      "type": "Municipals",
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
-      "status": "oficial",
-      "note": "Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 510
-        },
-        {
-          "name": "CiU",
-          "votes": 903
-        },
-        {
-          "name": "PP",
-          "votes": 37
-        },
-        {
-          "name": "IC",
-          "votes": 120
-        },
-        {
-          "name": "ERC",
-          "votes": 82
-        },
-        {
-          "name": "Altres candidatures",
-          "votes": 492
-        }
-      ]
-    },
-    {
-      "date": "1995-05-28",
-      "type": "Municipals",
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
-      "status": "oficial",
-      "note": "Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 371
-        },
-        {
-          "name": "CiU",
-          "votes": 479
-        },
-        {
-          "name": "PP",
-          "votes": 134
-        },
-        {
-          "name": "IC",
-          "votes": 246
-        },
-        {
-          "name": "ERC",
-          "votes": 375
-        },
-        {
-          "name": "Altres candidatures",
-          "votes": 609
-        }
-      ]
-    },
-    {
-      "date": "1991-05-26",
-      "type": "Municipals",
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
-      "status": "oficial",
-      "note": "Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 504
-        },
-        {
-          "name": "CiU",
-          "votes": 781
-        },
-        {
-          "name": "IC",
-          "votes": 390
-        }
-      ]
-    },
-    {
-      "date": "1987-06-10",
-      "type": "Municipals",
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
-      "status": "oficial",
-      "note": "Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 440
-        },
-        {
-          "name": "CiU",
-          "votes": 771
-        },
-        {
-          "name": "IC",
-          "votes": 431
-        }
-      ]
-    },
-    {
-      "date": "1983-05-08",
-      "type": "Municipals",
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
-      "status": "oficial",
-      "note": "Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 478
-        },
-        {
-          "name": "CiU",
-          "votes": 432
-        },
-        {
-          "name": "IC",
-          "votes": 305
-        },
-        {
-          "name": "Altres candidatures",
-          "votes": 734
-        }
-      ]
-    },
-    {
-      "date": "1979-04-03",
-      "type": "Municipals",
-      "source": "Idescat",
-      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
-      "status": "oficial",
-      "note": "Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
-      "parties": [
-        {
-          "name": "PSC",
-          "votes": 395
-        },
-        {
-          "name": "CiU",
-          "votes": 536
-        },
-        {
-          "name": "IC",
-          "votes": 460
-        },
-        {
-          "name": "Altres candidatures",
-          "votes": 552
-        }
-      ]
-    },
-    {
-      "date": "2011-11-20",
-      "type": "Congrés",
-      "census": 4176,
-      "voters": 2661,
-      "blank": 54,
-      "invalid": 82,
-      "parties": [
-        {
-          "name": "CiU",
-          "votes": 998,
-          "seats": null
-        },
-        {
-          "name": "PSC-PSOE",
-          "votes": 502,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 361,
-          "seats": null
-        },
-        {
-          "name": "ERC-RI.cat",
-          "votes": 300,
-          "seats": null
-        },
-        {
-          "name": "ICV-EUiA",
-          "votes": 186,
-          "seats": null
-        },
-        {
-          "name": "PxC",
-          "votes": 57,
-          "seats": null
-        },
-        {
-          "name": "Eb",
-          "votes": 54,
-          "seats": null
-        },
-        {
-          "name": "PIRATA.CAT",
-          "votes": 23,
-          "seats": null
-        },
-        {
-          "name": "PACMA",
-          "votes": 19,
-          "seats": null
-        },
-        {
-          "name": "UPyD",
-          "votes": 13,
-          "seats": null
-        },
-        {
-          "name": "ANTICAPITALISTES",
-          "votes": 9,
-          "seats": null
-        },
-        {
-          "name": "U.C.E.",
-          "votes": 3,
-          "seats": null
-        }
-      ],
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2011/generales/congreso/09/08/210.html",
-      "note": ""
-    },
-    {
-      "date": "2015-12-20",
-      "type": "Congrés",
-      "census": 4296,
-      "voters": 2825,
-      "blank": 22,
-      "invalid": 19,
-      "parties": [
-        {
-          "name": "DL",
-          "votes": 704,
-          "seats": null
-        },
-        {
-          "name": "ERC-CATSÍ",
-          "votes": 679,
-          "seats": null
-        },
-        {
-          "name": "EN COMÚ",
-          "votes": 639,
-          "seats": null
-        },
-        {
-          "name": "PSC-PSOE",
-          "votes": 261,
-          "seats": null
-        },
-        {
-          "name": "C's",
-          "votes": 201,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 167,
-          "seats": null
-        },
-        {
-          "name": "PACMA",
-          "votes": 58,
-          "seats": null
-        },
-        {
-          "name": "unio.cat",
-          "votes": 54,
-          "seats": null
-        },
-        {
-          "name": "RECORTES CERO-GRUPO VERDE",
-          "votes": 8,
-          "seats": null
-        },
-        {
-          "name": "PCPC",
-          "votes": 8,
-          "seats": null
-        },
-        {
-          "name": "UPYD",
-          "votes": 5,
-          "seats": null
-        }
-      ],
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2015/generales/congreso/09/08/210.html",
-      "note": ""
-    },
-    {
-      "date": "2016-06-26",
-      "type": "Congrés",
-      "census": 4329,
-      "voters": 2624,
-      "blank": 31,
-      "invalid": 30,
-      "parties": [
-        {
-          "name": "ERC-CATSÍ",
-          "votes": 743,
-          "seats": null
-        },
-        {
-          "name": "ECP",
-          "votes": 592,
-          "seats": null
-        },
-        {
-          "name": "CDC",
-          "votes": 572,
-          "seats": null
-        },
-        {
-          "name": "PSC-PSOE",
-          "votes": 231,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 197,
-          "seats": null
-        },
-        {
-          "name": "C's",
-          "votes": 159,
-          "seats": null
-        },
-        {
-          "name": "PACMA",
-          "votes": 59,
-          "seats": null
-        },
-        {
-          "name": "PCPC",
-          "votes": 7,
-          "seats": null
-        },
-        {
-          "name": "RECORTES CERO-GRUPO VERDE",
-          "votes": 3,
-          "seats": null
-        }
-      ],
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2016/generales/congreso/09/08/210.html",
-      "note": ""
-    },
-    {
-      "date": "2019-04-28",
-      "type": "Congrés",
-      "census": 4584,
-      "voters": 3455,
-      "blank": 23,
-      "invalid": 20,
-      "parties": [
-        {
-          "name": "ERC-SOBIRANISTES",
-          "votes": 1209,
-          "seats": null
-        },
-        {
-          "name": "JxCAT-JUNTS",
-          "votes": 635,
-          "seats": null
-        },
-        {
-          "name": "PSC",
-          "votes": 509,
-          "seats": null
-        },
-        {
-          "name": "ECP-GUANYEM EL CANVI",
-          "votes": 437,
-          "seats": null
-        },
-        {
-          "name": "Cs",
-          "votes": 218,
-          "seats": null
-        },
-        {
-          "name": "FRONT REPUBLICÀ",
-          "votes": 158,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 93,
-          "seats": null
-        },
-        {
-          "name": "VOX",
-          "votes": 82,
-          "seats": null
-        },
-        {
-          "name": "PACMA",
-          "votes": 64,
-          "seats": null
-        },
-        {
-          "name": "RECORTES CERO-GV",
-          "votes": 2,
-          "seats": null
-        },
-        {
-          "name": "CNV",
-          "votes": 2,
-          "seats": null
-        },
-        {
-          "name": "PCPC",
-          "votes": 2,
-          "seats": null
-        },
-        {
-          "name": "IZQP",
-          "votes": 1,
-          "seats": null
-        }
-      ],
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2019-28A/generales/congreso/09/08/210.html",
-      "note": ""
-    },
-    {
-      "date": "2019-11-10",
-      "type": "Congrés",
-      "census": 4640,
-      "voters": 3226,
-      "blank": 24,
-      "invalid": 26,
-      "parties": [
-        {
-          "name": "ERC-SOBIRANISTES",
-          "votes": 1001,
-          "seats": null
-        },
-        {
-          "name": "JxCAT-JUNTS",
-          "votes": 674,
-          "seats": null
-        },
-        {
-          "name": "PSOE",
-          "votes": 383,
-          "seats": null
-        },
-        {
-          "name": "CUP-PR",
-          "votes": 348,
-          "seats": null
-        },
-        {
-          "name": "ECP-GUANYEM EL CANVI",
-          "votes": 346,
-          "seats": null
-        },
-        {
-          "name": "VOX",
-          "votes": 131,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 120,
-          "seats": null
-        },
-        {
-          "name": "Cs",
-          "votes": 94,
-          "seats": null
-        },
-        {
-          "name": "PACMA",
-          "votes": 37,
-          "seats": null
-        },
-        {
-          "name": "MÁS PAÍS",
-          "votes": 30,
-          "seats": null
-        },
-        {
-          "name": "I.Fem",
-          "votes": 4,
-          "seats": null
-        },
-        {
-          "name": "PCPE",
-          "votes": 3,
-          "seats": null
-        },
-        {
-          "name": "RECORTES CERO-GV",
-          "votes": 2,
-          "seats": null
-        },
-        {
-          "name": "PUM+J",
-          "votes": 2,
-          "seats": null
-        },
-        {
-          "name": "PCTE",
-          "votes": 1,
-          "seats": null
-        }
-      ],
-      "source": "El País (recopilació electoral)",
-      "url": "https://resultados.elpais.com/elecciones/2019/generales/congreso/09/08/210.html",
-      "note": ""
-    },
-    {
-      "date": "2017-12-21",
-      "type": "Parlament",
-      "census": 4492,
-      "voters": 3601,
-      "blank": 24,
-      "invalid": 21,
-      "parties": [
-        {
-          "name": "JUNTSxCAT",
-          "votes": 1209,
-          "seats": null
-        },
-        {
-          "name": "ERC-CatSí",
-          "votes": 1015,
-          "seats": null
-        },
-        {
-          "name": "C's",
-          "votes": 549,
-          "seats": null
-        },
-        {
-          "name": "PSC",
-          "votes": 264,
-          "seats": null
-        },
-        {
-          "name": "CUP",
-          "votes": 248,
-          "seats": null
-        },
-        {
-          "name": "CatComú-Podem",
-          "votes": 159,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 67,
-          "seats": null
-        },
-        {
-          "name": "PACMA",
-          "votes": 35,
-          "seats": null
-        },
-        {
-          "name": "RECORTES CERO-GRUPO VERDE",
-          "votes": 10,
-          "seats": null
-        },
-        {
-          "name": "DIÀLEG (C. RETIRADA)",
-          "votes": 0,
-          "seats": null
-        }
-      ],
-      "source": "Generalitat · resultats definitius",
-      "url": "https://gencat.cat/economia/resultats-parlament2017/09AU/DAU0908921099.htm?lang=ca",
-      "note": ""
-    },
-    {
-      "date": "2021-02-14",
-      "type": "Parlament",
-      "census": 4726,
-      "voters": 2402,
-      "blank": 19,
-      "invalid": 37,
-      "parties": [
-        {
-          "name": "JxCat",
-          "votes": 725,
-          "seats": null
-        },
-        {
-          "name": "ERC",
-          "votes": 654,
-          "seats": null
-        },
-        {
-          "name": "PSC",
-          "votes": 329,
-          "seats": null
-        },
-        {
-          "name": "CUP-G",
-          "votes": 234,
-          "seats": null
-        },
-        {
-          "name": "ECP-PEC",
-          "votes": 96,
-          "seats": null
-        },
-        {
-          "name": "VOX",
-          "votes": 91,
-          "seats": null
-        },
-        {
-          "name": "PDeCAT",
-          "votes": 79,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 52,
-          "seats": null
-        },
-        {
-          "name": "Cs",
-          "votes": 43,
-          "seats": null
-        },
-        {
-          "name": "RECORTES CERO-GV-M",
-          "votes": 14,
-          "seats": null
-        },
-        {
-          "name": "MPIC",
-          "votes": 11,
-          "seats": null
-        },
-        {
-          "name": "FNC",
-          "votes": 6,
-          "seats": null
-        },
-        {
-          "name": "PNC",
-          "votes": 6,
-          "seats": null
-        },
-        {
-          "name": "PCTC",
-          "votes": 4,
-          "seats": null
-        },
-        {
-          "name": "IZQP",
-          "votes": 2,
-          "seats": null
-        }
-      ],
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-eleccions-14f-a-sant-feliu-de-codines-junts-per-catalunya-repeteix-victoria-tot-i-perdre-suport.html",
-      "note": "Cens calculat sumant votants i abstencions publicats."
-    },
-    {
-      "date": "2004-06-13",
-      "type": "Europees",
-      "census": 3714,
-      "voters": 1484,
-      "blank": 10,
-      "invalid": 4,
-      "parties": [
-        {
-          "name": "CiU",
-          "votes": 454,
-          "seats": null
-        },
-        {
-          "name": "PSC",
-          "votes": 450,
-          "seats": null
-        },
-        {
-          "name": "ERC",
-          "votes": 265,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 179,
-          "seats": null
-        },
-        {
-          "name": "ICV-EUiA",
-          "votes": 102,
-          "seats": null
-        },
-        {
-          "name": "Altres partits",
-          "votes": 20,
-          "seats": null
-        }
-      ],
-      "source": "Ajuntament",
-      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-les-eleccions-al-parlament-europeu.html",
-      "note": "Votants calculats a partir dels recomptes; altres partits agrupats."
-    },
-    {
-      "date": "2019-05-26",
-      "type": "Europees",
-      "census": 4616,
-      "voters": 2984,
-      "blank": 27,
-      "invalid": 17,
-      "parties": [
-        {
-          "name": "JxCAT-JUNTS",
-          "votes": 1196,
-          "seats": null
-        },
-        {
-          "name": "ERC-ARA REPÚBLIQUES",
-          "votes": 900,
-          "seats": null
-        },
-        {
-          "name": "PSC",
-          "votes": 367,
-          "seats": null
-        },
-        {
-          "name": "CeC-PODEMOS",
-          "votes": 143,
-          "seats": null
-        },
-        {
-          "name": "Cs",
-          "votes": 115,
-          "seats": null
-        },
-        {
-          "name": "PP",
-          "votes": 83,
-          "seats": null
-        },
-        {
-          "name": "VOX",
-          "votes": 45,
-          "seats": null
-        },
-        {
-          "name": "PACMA",
-          "votes": 44,
-          "seats": null
-        },
-        {
-          "name": "I.Fem",
-          "votes": 10,
-          "seats": null
-        },
-        {
-          "name": "PCPE/PCPC",
-          "votes": 8,
-          "seats": null
-        },
-        {
-          "name": "CV-EC",
-          "votes": 6,
-          "seats": null
-        },
-        {
-          "name": "PIRATES",
-          "votes": 5,
-          "seats": null
-        },
-        {
-          "name": "RECORTES CERO-LV-GVE",
-          "votes": 5,
-          "seats": null
-        },
-        {
-          "name": "MCR",
-          "votes": 3,
-          "seats": null
-        },
-        {
-          "name": "ADÑ",
-          "votes": 2,
-          "seats": null
-        },
-        {
-          "name": "VOLT",
-          "votes": 2,
-          "seats": null
-        },
-        {
-          "name": "CPE",
-          "votes": 2,
-          "seats": null
-        },
-        {
-          "name": "PCTE",
-          "votes": 2,
-          "seats": null
-        },
-        {
-          "name": "PH",
-          "votes": 1,
-          "seats": null
-        },
-        {
-          "name": "IGRE",
-          "votes": 1,
-          "seats": null
-        }
-      ],
-      "source": "El País (recopilació electoral)",
-      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
-      "note": ""
-    },
     {
       "date": "2024-06-09",
       "type": "Europees",
@@ -1705,7 +779,1601 @@
       ],
       "source": "El País / Periódico de Ibiza (recopilació electoral)",
       "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
-      "note": ""
+      "note": "",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "census": 4920,
+      "voters": 2591,
+      "blank": 35,
+      "invalid": 28,
+      "reported": 52.66,
+      "parties": [
+        {
+          "name": "CAT-JUNTS",
+          "votes": 885,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 462,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 462,
+          "seats": null
+        },
+        {
+          "name": "CUP-DT",
+          "votes": 155,
+          "seats": null
+        },
+        {
+          "name": "ALIANÇA.CAT",
+          "votes": 131,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 130,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 125,
+          "seats": null
+        },
+        {
+          "name": "COMUNS SUMAR",
+          "votes": 112,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 29,
+          "seats": null
+        },
+        {
+          "name": "ALHORA",
+          "votes": 20,
+          "seats": null
+        },
+        {
+          "name": "CS",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "FO",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "PCTC",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "PUM+J",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "IZQP-UNIDOS-DEF",
+          "votes": 0,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "note": "",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "census": 4834,
+      "voters": 2818,
+      "blank": 25,
+      "invalid": null,
+      "reported": 58.3,
+      "parties": [
+        {
+          "name": "PSC-PSOE",
+          "votes": 727,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 573,
+          "seats": null
+        },
+        {
+          "name": "JxCAT-JUNTS",
+          "votes": 485,
+          "seats": null
+        },
+        {
+          "name": "SUMAR-ECP",
+          "votes": 433,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 180,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 154,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 212,
+          "seats": null
+        }
+      ],
+      "source": "CatalunyaInfo (recopilació)",
+      "url": "https://www.catalunyainfo.com/ca/eleccions/sant-feliu-de-codines/",
+      "note": "Font secundària; candidatures minoritàries agrupades. No es calculen percentatges de vot vàlid fins a contrastar els nuls. L'Ajuntament publica 58,2% de participació provisional.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2023-05-28",
+      "type": "Municipals",
+      "census": 4846,
+      "voters": 2775,
+      "partyVotes": 2727,
+      "blank": 20,
+      "invalid": 28,
+      "reported": 56.7,
+      "parties": [
+        {
+          "name": "Primàries Codines",
+          "votes": 1182,
+          "seats": 6
+        },
+        {
+          "name": "Junts per Sant Feliu de Codines",
+          "votes": 1012,
+          "seats": 5
+        },
+        {
+          "name": "PSC",
+          "votes": 197,
+          "seats": 1
+        },
+        {
+          "name": "Junts per Catalunya",
+          "votes": 192,
+          "seats": 1
+        },
+        {
+          "name": "ERC",
+          "votes": 144,
+          "seats": 0
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "El percentatge publicat per Idescat (56,7%) discrepa de votants/cens (57,26%); es mostra el valor calculat. Vots per candidatura: recopilació CatalunyaInfo; regidors contrastats amb l'Ajuntament.",
+      "partyUrl": "https://www.catalunyainfo.com/ca/eleccions/sant-feliu-de-codines/",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "census": 4726,
+      "voters": 2402,
+      "blank": 19,
+      "invalid": 37,
+      "parties": [
+        {
+          "name": "JxCat",
+          "votes": 725,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 654,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 329,
+          "seats": null
+        },
+        {
+          "name": "CUP-G",
+          "votes": 234,
+          "seats": null
+        },
+        {
+          "name": "ECP-PEC",
+          "votes": 96,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 91,
+          "seats": null
+        },
+        {
+          "name": "PDeCAT",
+          "votes": 79,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 52,
+          "seats": null
+        },
+        {
+          "name": "Cs",
+          "votes": 43,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GV-M",
+          "votes": 14,
+          "seats": null
+        },
+        {
+          "name": "MPIC",
+          "votes": 11,
+          "seats": null
+        },
+        {
+          "name": "FNC",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "PNC",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "PCTC",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "IZQP",
+          "votes": 2,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-eleccions-14f-a-sant-feliu-de-codines-junts-per-catalunya-repeteix-victoria-tot-i-perdre-suport.html",
+      "note": "Cens calculat sumant votants i abstencions publicats.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "census": 4640,
+      "voters": 3226,
+      "blank": 24,
+      "invalid": 26,
+      "parties": [
+        {
+          "name": "ERC-SOBIRANISTES",
+          "votes": 1001,
+          "seats": null
+        },
+        {
+          "name": "JxCAT-JUNTS",
+          "votes": 674,
+          "seats": null
+        },
+        {
+          "name": "PSOE",
+          "votes": 383,
+          "seats": null
+        },
+        {
+          "name": "CUP-PR",
+          "votes": 348,
+          "seats": null
+        },
+        {
+          "name": "ECP-GUANYEM EL CANVI",
+          "votes": 346,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 131,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 120,
+          "seats": null
+        },
+        {
+          "name": "Cs",
+          "votes": 94,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 37,
+          "seats": null
+        },
+        {
+          "name": "MÁS PAÍS",
+          "votes": 30,
+          "seats": null
+        },
+        {
+          "name": "I.Fem",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "PCPE",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GV",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PUM+J",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PCTE",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2019/generales/congreso/09/08/210.html",
+      "note": "",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "census": 4616,
+      "voters": 2984,
+      "blank": 27,
+      "invalid": 17,
+      "parties": [
+        {
+          "name": "JxCAT-JUNTS",
+          "votes": 1196,
+          "seats": null
+        },
+        {
+          "name": "ERC-ARA REPÚBLIQUES",
+          "votes": 900,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 367,
+          "seats": null
+        },
+        {
+          "name": "CeC-PODEMOS",
+          "votes": 143,
+          "seats": null
+        },
+        {
+          "name": "Cs",
+          "votes": 115,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 83,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 45,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 44,
+          "seats": null
+        },
+        {
+          "name": "I.Fem",
+          "votes": 10,
+          "seats": null
+        },
+        {
+          "name": "PCPE/PCPC",
+          "votes": 8,
+          "seats": null
+        },
+        {
+          "name": "CV-EC",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "PIRATES",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-LV-GVE",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "MCR",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "ADÑ",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "VOLT",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "CPE",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PCTE",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PH",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "IGRE",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
+      "note": "",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "census": 4621,
+      "voters": 3023,
+      "partyVotes": 2976,
+      "blank": 23,
+      "invalid": 24,
+      "reported": 65.4,
+      "parties": [],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Detall de candidatures pendent.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "census": 4584,
+      "voters": 3455,
+      "blank": 23,
+      "invalid": 20,
+      "parties": [
+        {
+          "name": "ERC-SOBIRANISTES",
+          "votes": 1209,
+          "seats": null
+        },
+        {
+          "name": "JxCAT-JUNTS",
+          "votes": 635,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 509,
+          "seats": null
+        },
+        {
+          "name": "ECP-GUANYEM EL CANVI",
+          "votes": 437,
+          "seats": null
+        },
+        {
+          "name": "Cs",
+          "votes": 218,
+          "seats": null
+        },
+        {
+          "name": "FRONT REPUBLICÀ",
+          "votes": 158,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 93,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 82,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 64,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GV",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "CNV",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PCPC",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "IZQP",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2019-28A/generales/congreso/09/08/210.html",
+      "note": "",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "census": 4492,
+      "voters": 3601,
+      "blank": 24,
+      "invalid": 21,
+      "parties": [
+        {
+          "name": "JUNTSxCAT",
+          "votes": 1209,
+          "seats": null
+        },
+        {
+          "name": "ERC-CatSí",
+          "votes": 1015,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 549,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 264,
+          "seats": null
+        },
+        {
+          "name": "CUP",
+          "votes": 248,
+          "seats": null
+        },
+        {
+          "name": "CatComú-Podem",
+          "votes": 159,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 67,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 35,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GRUPO VERDE",
+          "votes": 10,
+          "seats": null
+        },
+        {
+          "name": "DIÀLEG (C. RETIRADA)",
+          "votes": 0,
+          "seats": null
+        }
+      ],
+      "source": "Generalitat · resultats definitius",
+      "url": "https://gencat.cat/economia/resultats-parlament2017/09AU/DAU0908921099.htm?lang=ca",
+      "note": "",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "census": 4329,
+      "voters": 2624,
+      "blank": 31,
+      "invalid": 30,
+      "parties": [
+        {
+          "name": "ERC-CATSÍ",
+          "votes": 743,
+          "seats": null
+        },
+        {
+          "name": "ECP",
+          "votes": 592,
+          "seats": null
+        },
+        {
+          "name": "CDC",
+          "votes": 572,
+          "seats": null
+        },
+        {
+          "name": "PSC-PSOE",
+          "votes": 231,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 197,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 159,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 59,
+          "seats": null
+        },
+        {
+          "name": "PCPC",
+          "votes": 7,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GRUPO VERDE",
+          "votes": 3,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2016/generales/congreso/09/08/210.html",
+      "note": "",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "census": 4296,
+      "voters": 2825,
+      "blank": 22,
+      "invalid": 19,
+      "parties": [
+        {
+          "name": "DL",
+          "votes": 704,
+          "seats": null
+        },
+        {
+          "name": "ERC-CATSÍ",
+          "votes": 679,
+          "seats": null
+        },
+        {
+          "name": "EN COMÚ",
+          "votes": 639,
+          "seats": null
+        },
+        {
+          "name": "PSC-PSOE",
+          "votes": 261,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 201,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 167,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 58,
+          "seats": null
+        },
+        {
+          "name": "unio.cat",
+          "votes": 54,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GRUPO VERDE",
+          "votes": 8,
+          "seats": null
+        },
+        {
+          "name": "PCPC",
+          "votes": 8,
+          "seats": null
+        },
+        {
+          "name": "UPYD",
+          "votes": 5,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2015/generales/congreso/09/08/210.html",
+      "note": "",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "census": 4298,
+      "blank": 20,
+      "invalid": 14,
+      "reported": 76.91,
+      "parties": [
+        {
+          "name": "JxSí",
+          "votes": 1961,
+          "seats": null
+        },
+        {
+          "name": "CUP",
+          "votes": 348,
+          "seats": null
+        },
+        {
+          "name": "Ciutadans",
+          "votes": 263,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 233,
+          "seats": null
+        },
+        {
+          "name": "CatSíqueesPot",
+          "votes": 199,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 150,
+          "seats": null
+        },
+        {
+          "name": "unio.cat",
+          "votes": 78,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 34,
+          "seats": null
+        },
+        {
+          "name": "Recortes Cero-Els Verds",
+          "votes": 11,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/6841-resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
+      "note": "La suma de vots publicats no concorda amb la participació publicada; no es presenta un total calculat.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "census": 4286,
+      "voters": 2653,
+      "partyVotes": 2585,
+      "blank": 45,
+      "invalid": 23,
+      "reported": 61.9,
+      "parties": [
+        {
+          "name": "Junts per Sant Feliu de Codines",
+          "votes": 1432,
+          "seats": 8
+        },
+        {
+          "name": "CiU",
+          "votes": 539,
+          "seats": 3
+        },
+        {
+          "name": "PSC-CP",
+          "votes": 252,
+          "seats": 1
+        },
+        {
+          "name": "ERC-AM",
+          "votes": 290,
+          "seats": 1
+        },
+        {
+          "name": "PP",
+          "votes": 39,
+          "seats": 0
+        },
+        {
+          "name": "SI",
+          "votes": 33,
+          "seats": 0
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Candidatures i regidors: Ajuntament. Participació calculada a partir d'Idescat.",
+      "partyUrl": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-les-eleccions-municipals-2015.html",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "census": 4220,
+      "voters": 1964,
+      "blank": 30,
+      "invalid": 11,
+      "reported": 46.54,
+      "parties": [
+        {
+          "name": "ERC-NECat-EPDD",
+          "votes": 708,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 608,
+          "seats": null
+        },
+        {
+          "name": "PSC-PSOE",
+          "votes": 164,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 163,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 86,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 52,
+          "seats": null
+        },
+        {
+          "name": "Altres",
+          "votes": 142,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-les-eleccions-al-parlament-europeu-a-sant-feliu-de-codines.html?lang=ca",
+      "note": "Altres candidatures agrupades.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "reported": 69.51,
+      "blank": 22,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 1200,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 648,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 231,
+          "seats": null
+        },
+        {
+          "name": "ICV",
+          "votes": 205,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 175,
+          "seats": null
+        },
+        {
+          "name": "SI",
+          "votes": 112,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 111,
+          "seats": null
+        },
+        {
+          "name": "CUP",
+          "votes": 107,
+          "seats": null
+        },
+        {
+          "name": "PxC",
+          "votes": 41,
+          "seats": null
+        },
+        {
+          "name": "Altres",
+          "votes": 95,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
+      "note": "Altres candidatures agrupades; cens i nuls no publicats.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "census": 4176,
+      "voters": 2661,
+      "blank": 54,
+      "invalid": 82,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 998,
+          "seats": null
+        },
+        {
+          "name": "PSC-PSOE",
+          "votes": 502,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 361,
+          "seats": null
+        },
+        {
+          "name": "ERC-RI.cat",
+          "votes": 300,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 186,
+          "seats": null
+        },
+        {
+          "name": "PxC",
+          "votes": 57,
+          "seats": null
+        },
+        {
+          "name": "Eb",
+          "votes": 54,
+          "seats": null
+        },
+        {
+          "name": "PIRATA.CAT",
+          "votes": 23,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 19,
+          "seats": null
+        },
+        {
+          "name": "UPyD",
+          "votes": 13,
+          "seats": null
+        },
+        {
+          "name": "ANTICAPITALISTES",
+          "votes": 9,
+          "seats": null
+        },
+        {
+          "name": "U.C.E.",
+          "votes": 3,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2011/generales/congreso/09/08/210.html",
+      "note": "",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "census": 4150,
+      "voters": 2548,
+      "partyVotes": 2425,
+      "blank": 70,
+      "invalid": 53,
+      "reported": 61.4,
+      "parties": [
+        {
+          "name": "PSC-PM",
+          "votes": 1708,
+          "seats": 10
+        },
+        {
+          "name": "CiU",
+          "votes": 408,
+          "seats": 2
+        },
+        {
+          "name": "SI",
+          "votes": 162,
+          "seats": 1
+        },
+        {
+          "name": "UPSF-Reagrupament-Ind-AM",
+          "votes": 89,
+          "seats": 0
+        },
+        {
+          "name": "PP",
+          "votes": 58,
+          "seats": 0
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "note": "Candidatures i regidors: Ajuntament. Dades generals: Idescat. Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
+      "partyUrl": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-les-eleccions-municipals-2011-a-sant-feliu-de-codines.html",
+      "status": "provisional"
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "census": 3943,
+      "voters": 1419,
+      "blank": 72,
+      "invalid": 21,
+      "reported": 35.99,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 450,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 382,
+          "seats": null
+        },
+        {
+          "name": "ERC-Edpv-V",
+          "votes": 194,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 166,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 78,
+          "seats": null
+        },
+        {
+          "name": "Altres partits",
+          "votes": 56,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-al-parlament-europeu-2009-celebrades-el-7-de-juny.html",
+      "note": "Altres candidatures agrupades.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés",
+      "census": 3893,
+      "voters": 2702,
+      "blank": 31,
+      "invalid": 23,
+      "reported": 69.41,
+      "parties": [
+        {
+          "name": "PSC-PSOE",
+          "votes": 1085,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 788,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 297,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 296,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 125,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
+      "note": "Només les candidatures publicades; llista parcial. Recompte no quadrat: diferència de 57 vots.",
+      "status": "pendent de contrast"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals",
+      "census": 3921,
+      "voters": 2436,
+      "partyVotes": 2298,
+      "blank": 80,
+      "invalid": 58,
+      "reported": 62.1,
+      "parties": [
+        {
+          "name": "PSC-PM",
+          "votes": 1332,
+          "seats": 8
+        },
+        {
+          "name": "CiU",
+          "votes": 576,
+          "seats": 3
+        },
+        {
+          "name": "ERC",
+          "votes": 150,
+          "seats": 1
+        },
+        {
+          "name": "ISF-FIC",
+          "votes": 186,
+          "seats": 1
+        },
+        {
+          "name": "PP",
+          "votes": 54,
+          "seats": 0
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "note": "Candidatures i regidors: Ajuntament. Dades generals: Idescat. Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
+      "partyUrl": "https://www.santfeliudecodines.cat/actualitat/noticies/pladevall-sera-el-nou-alcalde.html",
+      "status": "oficial"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "census": 3820,
+      "voters": 2230,
+      "blank": 43,
+      "invalid": 17,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 945,
+          "seats": null
+        },
+        {
+          "name": "PSC-CpC",
+          "votes": 458,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 419,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 160,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 122,
+          "seats": null
+        },
+        {
+          "name": "Altres partits",
+          "votes": 66,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-eleccions-al-parlament-de-catalunya-2006.html?lang=ca",
+      "note": "Altres partits agrupats.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "census": 3714,
+      "voters": 1484,
+      "blank": 10,
+      "invalid": 4,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 454,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 450,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 265,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 179,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 102,
+          "seats": null
+        },
+        {
+          "name": "Altres partits",
+          "votes": 20,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-les-eleccions-al-parlament-europeu.html",
+      "note": "Votants calculats a partir dels recomptes; altres partits agrupats.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés",
+      "reported": 76.75,
+      "parties": [
+        {
+          "name": "PSC-PSOE",
+          "votes": 725,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 940,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 312,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 673,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 136,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
+      "note": "Comparativa de 2004 publicada el 2008; llista parcial.",
+      "status": "pendent de verificació directa de la font"
+    },
+    {
+      "date": "2003-05-25",
+      "type": "Municipals",
+      "census": 3751,
+      "voters": 2379,
+      "partyVotes": 2276,
+      "blank": 72,
+      "invalid": 31,
+      "reported": 63.4,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 454
+        },
+        {
+          "name": "CiU",
+          "votes": 1071
+        },
+        {
+          "name": "PP",
+          "votes": 65
+        },
+        {
+          "name": "ERC",
+          "votes": 273
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 413
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes.  Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "status": "oficial"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "census": 3514,
+      "voters": 2221,
+      "partyVotes": 2144,
+      "blank": 47,
+      "invalid": 30,
+      "reported": 63.2,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 510
+        },
+        {
+          "name": "CiU",
+          "votes": 903
+        },
+        {
+          "name": "PP",
+          "votes": 37
+        },
+        {
+          "name": "IC",
+          "votes": 120
+        },
+        {
+          "name": "ERC",
+          "votes": 82
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 492
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes.  Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "status": "oficial"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals",
+      "census": 3222,
+      "voters": 2275,
+      "partyVotes": 2214,
+      "blank": 38,
+      "invalid": 23,
+      "reported": 70.6,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 371
+        },
+        {
+          "name": "CiU",
+          "votes": 479
+        },
+        {
+          "name": "PP",
+          "votes": 134
+        },
+        {
+          "name": "IC",
+          "votes": 246
+        },
+        {
+          "name": "ERC",
+          "votes": 375
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 609
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes.  Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "status": "oficial"
+    },
+    {
+      "date": "1991-05-26",
+      "type": "Municipals",
+      "census": 2842,
+      "voters": 1773,
+      "partyVotes": 1675,
+      "blank": 51,
+      "invalid": 47,
+      "reported": 62.4,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 504
+        },
+        {
+          "name": "CiU",
+          "votes": 781
+        },
+        {
+          "name": "IC",
+          "votes": 390
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes.  Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "status": "oficial"
+    },
+    {
+      "date": "1987-06-10",
+      "type": "Municipals",
+      "census": 2616,
+      "voters": 1853,
+      "partyVotes": 1642,
+      "blank": 111,
+      "invalid": 100,
+      "reported": 70.8,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 440
+        },
+        {
+          "name": "CiU",
+          "votes": 771
+        },
+        {
+          "name": "IC",
+          "votes": 431
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes.  Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "status": "oficial"
+    },
+    {
+      "date": "1983-05-08",
+      "type": "Municipals",
+      "census": 2484,
+      "voters": 1985,
+      "partyVotes": 1949,
+      "blank": 10,
+      "invalid": 26,
+      "reported": 79.9,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 478
+        },
+        {
+          "name": "CiU",
+          "votes": 432
+        },
+        {
+          "name": "IC",
+          "votes": 305
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 734
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes.  Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "status": "oficial"
+    },
+    {
+      "date": "1979-04-03",
+      "type": "Municipals",
+      "census": 2450,
+      "voters": 1959,
+      "partyVotes": 1943,
+      "blank": 6,
+      "invalid": 10,
+      "reported": 80,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 395
+        },
+        {
+          "name": "CiU",
+          "votes": 536
+        },
+        {
+          "name": "IC",
+          "votes": 460
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 552
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes.  Agrupació de candidatures segons Idescat; altres candidatures no desglossades. Els zeros no acrediten que una candidatura es presentés.",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392",
+      "status": "oficial"
     }
   ],
   "archive": [
