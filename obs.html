@@ -10,6 +10,7 @@
   ?modo=faldo    franja a baix (per defecte)
   ?modo=complet  pantalla sencera
   ?modo=ticker   línia que passa
+  ?modo=lateral  columna estreta a la dreta, només % de vot
   ?fons=1        fons de prova (només per veure-ho al navegador; a OBS NO)
   ?demo          números inventats que van pujant
 -->
@@ -71,6 +72,25 @@ body.fons{background:radial-gradient(ellipse at 30% 35%,#6b7a8c 0%,#3b4450 45%,#
 #complet .row .r23{width:170px;flex:none;text-align:right;font-size:22px;font-weight:500;color:var(--muted)}
 #complet .row.alt .nom,#complet .row.alt .pc{color:var(--muted)}
 #complet .peu{position:absolute;left:48px;right:48px;bottom:22px;display:flex;justify-content:space-between;font-size:20px;font-weight:500;color:var(--muted)}
+
+/* ---------- LATERAL (columna estreta a la dreta, estil TV) ---------- */
+#lateral{position:absolute;right:72px;top:150px;width:400px;border-radius:10px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.35);background:var(--panel)}
+#lateral .cap{background:var(--deep);color:#fff;padding:16px 20px 14px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+#lateral .cap .logo{height:34px;width:auto}
+#lateral .cap .esc{text-align:right;line-height:1.1}
+#lateral .cap .esc span{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+#lateral .cap .esc b{font-family:"Bitter",Georgia,serif;font-weight:800;font-size:32px}
+#lateral .t{font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:12px 20px 4px}
+#lateral .rows{position:relative;margin:0 20px 14px}
+#lateral .row{position:absolute;left:0;right:0;height:58px;transition:top .9s cubic-bezier(.5,0,.2,1)}
+#lateral .row .l{display:flex;align-items:baseline;gap:10px;height:38px;padding-top:6px}
+#lateral .row .sw{width:10px;height:22px;border-radius:2px;flex:none;align-self:center}
+#lateral .row .nom{flex:1;font-size:23px;font-weight:700}
+#lateral .row .pc{font-size:30px;line-height:1}
+#lateral .row .pc small{font-size:18px}
+#lateral .row .bar{height:7px;background:var(--track);border-radius:4px;overflow:hidden;margin-left:20px}
+#lateral .row .bar i{display:block;height:100%;width:0;transition:width 1s ease}
+#lateral .row.alt .nom,#lateral .row.alt .pc{color:var(--muted)}
 
 /* ---------- TICKER ---------- */
 #ticker{position:absolute;left:0;right:0;bottom:48px;height:76px;display:flex;box-shadow:0 4px 18px rgba(0,0,0,.35)}
@@ -207,7 +227,7 @@ const totalVots = d => d.partits.reduce((s,p)=>s+p.v,0) + d.blancs + d.nuls;
 const PRINCIPALS = ["PSC-PSOE","ERC","JxCAT","Comuns-FA","Alhora","PP","VOX"];
 const params = new URLSearchParams(location.search);
 const DEMO = params.has("demo");
-const MODE = ["faldo","complet","ticker"].includes(params.get("modo")) ? params.get("modo") : "faldo";
+const MODE = ["faldo","complet","ticker","lateral"].includes(params.get("modo")) ? params.get("modo") : "faldo";
 if (params.get("fons") === "1") document.body.classList.add("fons");
 let demoStep = 0, last = null;
 const fmt = n => n.toLocaleString("ca-ES");
@@ -297,6 +317,28 @@ function renderComplet(m){
   prune(rows, m.rows.map(r=>r.key));
 }
 
+/* ---------- LATERAL ---------- */
+function renderLateral(m){
+  let box = document.getElementById("lateral");
+  if (!box){
+    stage.innerHTML = `<div id="lateral"><div class="cap">${logoHTML}<div class="esc"><span>Escrutat</span><b></b></div></div>
+      <div class="t">Congrés · Sant Feliu de Codines</div><div class="rows"></div></div>`;
+    box = document.getElementById("lateral");
+  }
+  box.querySelector(".esc b").textContent = escTxt(m);
+  const rows = box.querySelector(".rows"), h = 58;
+  rows.style.height = (m.rows.length*h) + "px";
+  m.rows.forEach((r,i)=>{
+    const e = el(rows, r.key, "row"+(r.alt?" alt":""), `<div class="l"><span class="sw"></span><span class="nom ell"></span><span class="pc num"></span></div><div class="bar"><i></i></div>`);
+    e.style.top = (i*h)+"px";
+    e.querySelector(".sw").style.background = r.color;
+    e.querySelector(".nom").textContent = r.nom;
+    e.querySelector(".pc").innerHTML = pcHTML(r.s, m.buit);
+    const b = e.querySelector(".bar i"); b.style.background = r.color; b.style.width = (r.s/m.maxS*100)+"%";
+  });
+  prune(rows, m.rows.map(r=>r.key));
+}
+
 /* ---------- TICKER ---------- */
 let tickPending = null;
 function tickerItems(m){
@@ -326,7 +368,7 @@ function renderTicker(m){
 function render(){
   if (!last) return;
   const m = model(last);
-  ({faldo:renderFaldo, complet:renderComplet, ticker:renderTicker})[MODE](m);
+  ({faldo:renderFaldo, complet:renderComplet, ticker:renderTicker, lateral:renderLateral})[MODE](m);
   stage.classList.add("on");
 }
 
