@@ -1,0 +1,318 @@
+{
+  "schema": 1,
+  "municipality": "Sant Feliu de Codines",
+  "note": "Inventari inicial de convocatòries; calendari pendent de contrast. Dades pròpies transcrites de publicacions facilitades a la redacció; no són dades oficials.",
+  "elections": [
+    {
+      "date": "1977-06-15",
+      "type": "Congrés"
+    },
+    {
+      "date": "1979-03-01",
+      "type": "Congrés"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés"
+    },
+    {
+      "date": "1989-10-29",
+      "type": "Congrés"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés"
+    },
+    {
+      "date": "1996-03-03",
+      "type": "Congrés"
+    },
+    {
+      "date": "2000-03-12",
+      "type": "Congrés"
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés"
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés"
+    },
+    {
+      "date": "1979-04-03",
+      "type": "Municipals"
+    },
+    {
+      "date": "1983-05-08",
+      "type": "Municipals"
+    },
+    {
+      "date": "1987-06-10",
+      "type": "Municipals"
+    },
+    {
+      "date": "1991-05-26",
+      "type": "Municipals"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals"
+    },
+    {
+      "date": "2003-05-25",
+      "type": "Municipals"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals"
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals"
+    },
+    {
+      "date": "2023-05-28",
+      "type": "Municipals"
+    },
+    {
+      "date": "1980-03-20",
+      "type": "Parlament"
+    },
+    {
+      "date": "1984-04-29",
+      "type": "Parlament"
+    },
+    {
+      "date": "1988-05-29",
+      "type": "Parlament"
+    },
+    {
+      "date": "1992-03-15",
+      "type": "Parlament"
+    },
+    {
+      "date": "1995-11-19",
+      "type": "Parlament"
+    },
+    {
+      "date": "1999-10-17",
+      "type": "Parlament"
+    },
+    {
+      "date": "2003-11-16",
+      "type": "Parlament"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament"
+    },
+    {
+      "date": "1987-06-10",
+      "type": "Europees"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Europees"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees"
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees"
+    }
+  ],
+  "participation": [
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "time": "13:00",
+      "percent": 30.75,
+      "source": "Ona Codinenca / Ton Falqués",
+      "status": "propi"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "time": "17:30",
+      "percent": 44.72,
+      "source": "Ton Falqués",
+      "status": "propi"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "time": null,
+      "percent": 49.29,
+      "source": "Ton Falqués",
+      "status": "hora desconeguda"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "time": null,
+      "percent": 61.83,
+      "source": "Ona Codinenca",
+      "status": "hora desconeguda"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "time": null,
+      "percent": 68.7,
+      "source": "Ona Codinenca",
+      "status": "hora desconeguda"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "time": "13:00",
+      "percent": 36.5,
+      "source": "Comparació Ona Codinenca 21/12/2017",
+      "status": "estimat"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "time": "14:30",
+      "percent": 49.6,
+      "source": "Ona Codinenca",
+      "status": "propi"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "time": "17:00",
+      "percent": 57.5,
+      "source": "Ona Codinenca 21/12/2017",
+      "status": "propi"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 76.91,
+      "source": "Ona Codinenca",
+      "status": "propi"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "time": null,
+      "percent": 70.95,
+      "source": "Ona Codinenca",
+      "status": "hora desconeguda"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "time": "13:00",
+      "percent": 33,
+      "source": "Ona Codinenca",
+      "status": "estimat"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "time": "17:00",
+      "percent": 56,
+      "source": "Ona Codinenca",
+      "status": "propi"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 80.16,
+      "source": "Ona Codinenca",
+      "status": "propi"
+    }
+  ],
+  "results": []
+}
