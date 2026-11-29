@@ -1,0 +1,3869 @@
+{
+  "schema": 1,
+  "method": "Normalització de marques electorals, no identitat jurídica. Famílies opcionals i provisionals; les coalicions no es desagreguen. Les agrupacions locals no s'infereixen del nom. Les files no reconegudes es mantenen originals. Revisió documental individual pendent.",
+  "rules": [
+    {
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "names": [
+        "PSC",
+        "PSC-PSOE",
+        "PSOE"
+      ],
+      "types": [
+        "Congrés",
+        "Europees",
+        "Parlament"
+      ],
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència."
+    },
+    {
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "names": [
+        "PSC",
+        "PSC-PM",
+        "PSC-CP"
+      ],
+      "types": [
+        "Municipals"
+      ],
+      "note": "Variants de la candidatura socialista municipal."
+    },
+    {
+      "party": "PSC-CpC",
+      "family": "Socialista · PSC",
+      "names": [
+        "PSC-CpC"
+      ],
+      "types": [
+        "Parlament"
+      ],
+      "note": "Coalició PSC–Ciutadans pel Canvi; només agrupació de família."
+    },
+    {
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "names": [
+        "ERC",
+        "Esquerra",
+        "ERC-AM",
+        "ERC-CatSí",
+        "ERC-CATSÍ"
+      ],
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots."
+    },
+    {
+      "party": "ERC-RI.cat",
+      "family": "Republicana · ERC",
+      "names": [
+        "ERC-RI.cat"
+      ],
+      "note": "Coalició; només família."
+    },
+    {
+      "party": "ERC-Sobiranistes",
+      "family": "Republicana · ERC",
+      "names": [
+        "ERC-SOBIRANISTES"
+      ],
+      "note": "Coalició; només família."
+    },
+    {
+      "party": "Ara Repúbliques",
+      "family": "Republicana · ERC",
+      "names": [
+        "ERC-ARA REPÚBLIQUES"
+      ],
+      "note": "Coalició europea; el total correspon a la llista sencera."
+    },
+    {
+      "party": "ERC-NECat-EPDD",
+      "family": "Republicana · ERC",
+      "names": [
+        "ERC-NECat-EPDD"
+      ],
+      "note": "Coalició europea; només família."
+    },
+    {
+      "party": "ERC-Edpv-V",
+      "family": "Republicana · ERC",
+      "names": [
+        "ERC-Edpv-V"
+      ],
+      "note": "Coalició europea; només família."
+    },
+    {
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "names": [
+        "PP",
+        "P.P."
+      ],
+      "note": "Variants ortogràfiques."
+    },
+    {
+      "party": "AP",
+      "family": "Conservadora · AP/PP",
+      "names": [
+        "AP"
+      ],
+      "note": "Antecedent històric, no equivalència estricta."
+    },
+    {
+      "party": "AP-PDP-PL",
+      "family": "Conservadora · AP/PP",
+      "names": [
+        "AP-PDP-PL"
+      ],
+      "note": "Coalició històrica; només família."
+    },
+    {
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "names": [
+        "CiU",
+        "CIU"
+      ],
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts."
+    },
+    {
+      "party": "CDC",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "names": [
+        "CDC"
+      ],
+      "note": "Partit diferenciat."
+    },
+    {
+      "party": "Democràcia i Llibertat",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "names": [
+        "DL"
+      ],
+      "note": "Coalició diferenciada."
+    },
+    {
+      "party": "PDeCAT",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "names": [
+        "PDeCAT"
+      ],
+      "note": "Partit diferenciat; pot coexistir amb Junts."
+    },
+    {
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "names": [
+        "JxCAT-JUNTS",
+        "JUNTSxCAT",
+        "JxCat",
+        "CAT-JUNTS",
+        "Junts",
+        "JUNTS UE"
+      ],
+      "types": [
+        "Congrés",
+        "Parlament",
+        "Europees"
+      ],
+      "note": "Marca electoral Junts; agrupació per denominació, no identitat jurídica."
+    },
+    {
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "names": [
+        "Junts per Catalunya"
+      ],
+      "types": [
+        "Municipals"
+      ],
+      "note": "Denominació explícita."
+    },
+    {
+      "party": "Junts per Sant Feliu de Codines",
+      "family": "Junts per Sant Feliu de Codines (local)",
+      "names": [
+        "Junts per SFC",
+        "Junts per Sant Feliu de Codines"
+      ],
+      "types": [
+        "Municipals"
+      ],
+      "note": "Candidatura local; no es fusiona amb Junts per Catalunya."
+    },
+    {
+      "party": "PSUC",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "PSUC"
+      ],
+      "note": "Antecedent històric, no equivalència de partit."
+    },
+    {
+      "party": "IC",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "IC"
+      ],
+      "note": "Marca històrica diferenciada."
+    },
+    {
+      "party": "ICV",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "ICV"
+      ],
+      "note": "Partit diferenciat."
+    },
+    {
+      "party": "ICV-EUiA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "ICV-EUiA"
+      ],
+      "note": "Coalició diferenciada."
+    },
+    {
+      "party": "IU",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "IU"
+      ],
+      "note": "Coalició diferenciada."
+    },
+    {
+      "party": "En Comú Podem",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "ECP",
+        "ECP-GUANYEM EL CANVI",
+        "EN COMÚ",
+        "ECP-PEC"
+      ],
+      "note": "Variants de marca electoral; composició variable."
+    },
+    {
+      "party": "Catalunya Sí que es Pot",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "CatSíqueesPot"
+      ],
+      "note": "Coalició diferenciada."
+    },
+    {
+      "party": "Catalunya en Comú–Podem",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "CatComú-Podem",
+        "CeC-PODEMOS"
+      ],
+      "note": "Coalició diferenciada."
+    },
+    {
+      "party": "Comuns Sumar",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "COMUNS SUMAR"
+      ],
+      "note": "Marca diferenciada de Sumar."
+    },
+    {
+      "party": "Sumar",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "Sumar"
+      ],
+      "note": "Coalició diferenciada."
+    },
+    {
+      "party": "Podemos",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "names": [
+        "PODEMOS"
+      ],
+      "note": "Partit diferenciat; pot coexistir amb Sumar."
+    },
+    {
+      "party": "CUP",
+      "family": "CUP",
+      "names": [
+        "CUP",
+        "CUP-PR",
+        "CUP-G",
+        "CUP-DT"
+      ],
+      "note": "Variants de marca electoral CUP; coalicions no desagregades."
+    },
+    {
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "names": [
+        "Cs",
+        "CS",
+        "C's",
+        "Ciutadans"
+      ],
+      "note": "Variants de denominació."
+    },
+    {
+      "party": "Vox",
+      "family": "Vox",
+      "names": [
+        "VOX",
+        "Vox"
+      ],
+      "note": "Variants ortogràfiques."
+    },
+    {
+      "party": "PACMA",
+      "family": "PACMA",
+      "names": [
+        "PACMA",
+        "PACMA-ANIMALISTA"
+      ],
+      "note": "Variants de denominació."
+    },
+    {
+      "party": "UPyD",
+      "family": "UPyD",
+      "names": [
+        "UPyD",
+        "UPYD"
+      ],
+      "note": "Variants ortogràfiques."
+    }
+  ],
+  "overrides": [
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "PSOE",
+      "party": "PSOE (1977)",
+      "family": "Socialista · PSC",
+      "note": "Candidatura anterior a la constitució del PSC actual; només família.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "name": "Junts",
+      "party": "Junts (municipals 2019, pendent)",
+      "family": "Junts (municipals 2019, pendent)",
+      "note": "No s'assigna a cap de les dues candidatures Junts sense verificar la denominació completa.",
+      "status": "pendent"
+    }
+  ],
+  "entries": [
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "JUNTS UE",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Marca electoral Junts; agrupació per denominació, no identitat jurídica.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "ERC-ARA REPÚBLIQUES",
+      "party": "Ara Repúbliques",
+      "family": "Republicana · ERC",
+      "note": "Coalició europea; el total correspon a la llista sencera.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "PODEMOS",
+      "party": "Podemos",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Partit diferenciat; pot coexistir amb Sumar.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "COMUNS SUMAR",
+      "party": "Comuns Sumar",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Marca diferenciada de Sumar.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "VOX",
+      "party": "Vox",
+      "family": "Vox",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "SALF",
+      "party": "SALF",
+      "family": "SALF",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "FO",
+      "party": "FO",
+      "family": "FO",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "IE",
+      "party": "IE",
+      "family": "IE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "PIRATES.CAT / REBELS",
+      "party": "PIRATES.CAT / REBELS",
+      "family": "PIRATES.CAT / REBELS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "PCPE/PCPC",
+      "party": "PCPE/PCPC",
+      "family": "PCPE/PCPC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "Cs",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "PFAC",
+      "party": "PFAC",
+      "family": "PFAC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "PMR",
+      "party": "PMR",
+      "family": "PMR",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "PCTC",
+      "party": "PCTC",
+      "family": "PCTC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "EXISTE",
+      "party": "EXISTE",
+      "family": "EXISTE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "CRT",
+      "party": "CRT",
+      "family": "CRT",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "EXTREMEÑOS",
+      "party": "EXTREMEÑOS",
+      "family": "EXTREMEÑOS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "GLG",
+      "party": "GLG",
+      "family": "GLG",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "CEUS",
+      "party": "CEUS",
+      "family": "CEUS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "J.U.E.X.",
+      "party": "J.U.E.X.",
+      "family": "J.U.E.X.",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "SAE",
+      "party": "SAE",
+      "family": "SAE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "name": "FE de las JONS",
+      "party": "FE de las JONS",
+      "family": "FE de las JONS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "CAT-JUNTS",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Marca electoral Junts; agrupació per denominació, no identitat jurídica.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "CUP-DT",
+      "party": "CUP",
+      "family": "CUP",
+      "note": "Variants de marca electoral CUP; coalicions no desagregades.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "ALIANÇA.CAT",
+      "party": "ALIANÇA.CAT",
+      "family": "ALIANÇA.CAT",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "VOX",
+      "party": "Vox",
+      "family": "Vox",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "COMUNS SUMAR",
+      "party": "Comuns Sumar",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Marca diferenciada de Sumar.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "ALHORA",
+      "party": "ALHORA",
+      "family": "ALHORA",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "CS",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "FO",
+      "party": "FO",
+      "family": "FO",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "PCTC",
+      "party": "PCTC",
+      "family": "PCTC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "PUM+J",
+      "party": "PUM+J",
+      "family": "PUM+J",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "RECORTES CERO",
+      "party": "RECORTES CERO",
+      "family": "RECORTES CERO",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "name": "IZQP-UNIDOS-DEF",
+      "party": "IZQP-UNIDOS-DEF",
+      "family": "IZQP-UNIDOS-DEF",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "Junts",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Marca electoral Junts; agrupació per denominació, no identitat jurídica.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "Sumar",
+      "party": "Sumar",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "Vox",
+      "party": "Vox",
+      "family": "Vox",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "CUP",
+      "party": "CUP",
+      "family": "CUP",
+      "note": "Variants de marca electoral CUP; coalicions no desagregades.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "PDeCAT",
+      "party": "PDeCAT",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Partit diferenciat; pot coexistir amb Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "FO",
+      "party": "FO",
+      "family": "FO",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "PCTC",
+      "party": "PCTC",
+      "family": "PCTC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2023-07-23",
+      "type": "Congrés",
+      "name": "RECORTES CERO",
+      "party": "RECORTES CERO",
+      "family": "RECORTES CERO",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2023-05-28",
+      "type": "Municipals",
+      "name": "Primàries Codines",
+      "party": "Primàries Codines",
+      "family": "Primàries Codines",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2023-05-28",
+      "type": "Municipals",
+      "name": "Junts per Sant Feliu de Codines",
+      "party": "Junts per Sant Feliu de Codines",
+      "family": "Junts per Sant Feliu de Codines (local)",
+      "note": "Candidatura local; no es fusiona amb Junts per Catalunya.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-05-28",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-05-28",
+      "type": "Municipals",
+      "name": "Junts per Catalunya",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Denominació explícita.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2023-05-28",
+      "type": "Municipals",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "JxCat",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Marca electoral Junts; agrupació per denominació, no identitat jurídica.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "CUP-G",
+      "party": "CUP",
+      "family": "CUP",
+      "note": "Variants de marca electoral CUP; coalicions no desagregades.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "ECP-PEC",
+      "party": "En Comú Podem",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Variants de marca electoral; composició variable.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "VOX",
+      "party": "Vox",
+      "family": "Vox",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "PDeCAT",
+      "party": "PDeCAT",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Partit diferenciat; pot coexistir amb Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "Cs",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "RECORTES CERO-GV-M",
+      "party": "RECORTES CERO-GV-M",
+      "family": "RECORTES CERO-GV-M",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "MPIC",
+      "party": "MPIC",
+      "family": "MPIC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "FNC",
+      "party": "FNC",
+      "family": "FNC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "PNC",
+      "party": "PNC",
+      "family": "PNC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "PCTC",
+      "party": "PCTC",
+      "family": "PCTC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "name": "IZQP",
+      "party": "IZQP",
+      "family": "IZQP",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "ERC-SOBIRANISTES",
+      "party": "ERC-Sobiranistes",
+      "family": "Republicana · ERC",
+      "note": "Coalició; només família.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "JxCAT-JUNTS",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Marca electoral Junts; agrupació per denominació, no identitat jurídica.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "CUP-PR",
+      "party": "CUP",
+      "family": "CUP",
+      "note": "Variants de marca electoral CUP; coalicions no desagregades.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "ECP-GUANYEM EL CANVI",
+      "party": "En Comú Podem",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Variants de marca electoral; composició variable.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "VOX",
+      "party": "Vox",
+      "family": "Vox",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "Cs",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "MÁS PAÍS",
+      "party": "MÁS PAÍS",
+      "family": "MÁS PAÍS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "I.Fem",
+      "party": "I.Fem",
+      "family": "I.Fem",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "PCPE",
+      "party": "PCPE",
+      "family": "PCPE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "RECORTES CERO-GV",
+      "party": "RECORTES CERO-GV",
+      "family": "RECORTES CERO-GV",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "PUM+J",
+      "party": "PUM+J",
+      "family": "PUM+J",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "name": "PCTE",
+      "party": "PCTE",
+      "family": "PCTE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "JxCAT-JUNTS",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Marca electoral Junts; agrupació per denominació, no identitat jurídica.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "ERC-ARA REPÚBLIQUES",
+      "party": "Ara Repúbliques",
+      "family": "Republicana · ERC",
+      "note": "Coalició europea; el total correspon a la llista sencera.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "CeC-PODEMOS",
+      "party": "Catalunya en Comú–Podem",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "Cs",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "VOX",
+      "party": "Vox",
+      "family": "Vox",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "I.Fem",
+      "party": "I.Fem",
+      "family": "I.Fem",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "PCPE/PCPC",
+      "party": "PCPE/PCPC",
+      "family": "PCPE/PCPC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "CV-EC",
+      "party": "CV-EC",
+      "family": "CV-EC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "PIRATES",
+      "party": "PIRATES",
+      "family": "PIRATES",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "RECORTES CERO-LV-GVE",
+      "party": "RECORTES CERO-LV-GVE",
+      "family": "RECORTES CERO-LV-GVE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "MCR",
+      "party": "MCR",
+      "family": "MCR",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "ADÑ",
+      "party": "ADÑ",
+      "family": "ADÑ",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "VOLT",
+      "party": "VOLT",
+      "family": "VOLT",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "CPE",
+      "party": "CPE",
+      "family": "CPE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "PCTE",
+      "party": "PCTE",
+      "family": "PCTE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "PH",
+      "party": "PH",
+      "family": "PH",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "name": "IGRE",
+      "party": "IGRE",
+      "family": "IGRE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "name": "Junts",
+      "party": "Junts (municipals 2019, pendent)",
+      "family": "Junts (municipals 2019, pendent)",
+      "note": "No s'assigna a cap de les dues candidatures Junts sense verificar la denominació completa.",
+      "status": "pendent"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "name": "Primàries Codines",
+      "party": "Primàries Codines",
+      "family": "Primàries Codines",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "name": "CIRC",
+      "party": "CIRC",
+      "family": "CIRC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "ERC-SOBIRANISTES",
+      "party": "ERC-Sobiranistes",
+      "family": "Republicana · ERC",
+      "note": "Coalició; només família.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "JxCAT-JUNTS",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Marca electoral Junts; agrupació per denominació, no identitat jurídica.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "ECP-GUANYEM EL CANVI",
+      "party": "En Comú Podem",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Variants de marca electoral; composició variable.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "Cs",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "FRONT REPUBLICÀ",
+      "party": "FRONT REPUBLICÀ",
+      "family": "FRONT REPUBLICÀ",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "VOX",
+      "party": "Vox",
+      "family": "Vox",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "RECORTES CERO-GV",
+      "party": "RECORTES CERO-GV",
+      "family": "RECORTES CERO-GV",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "CNV",
+      "party": "CNV",
+      "family": "CNV",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "PCPC",
+      "party": "PCPC",
+      "family": "PCPC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "name": "IZQP",
+      "party": "IZQP",
+      "family": "IZQP",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "JUNTSxCAT",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Marca electoral Junts; agrupació per denominació, no identitat jurídica.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "ERC-CatSí",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "C's",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "CUP",
+      "party": "CUP",
+      "family": "CUP",
+      "note": "Variants de marca electoral CUP; coalicions no desagregades.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "CatComú-Podem",
+      "party": "Catalunya en Comú–Podem",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "RECORTES CERO-GRUPO VERDE",
+      "party": "RECORTES CERO-GRUPO VERDE",
+      "family": "RECORTES CERO-GRUPO VERDE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "name": "DIÀLEG (C. RETIRADA)",
+      "party": "DIÀLEG (C. RETIRADA)",
+      "family": "DIÀLEG (C. RETIRADA)",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "name": "ERC-CATSÍ",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "name": "ECP",
+      "party": "En Comú Podem",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Variants de marca electoral; composició variable.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "name": "CDC",
+      "party": "CDC",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Partit diferenciat.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "name": "PSC-PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "name": "C's",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "name": "PCPC",
+      "party": "PCPC",
+      "family": "PCPC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "name": "RECORTES CERO-GRUPO VERDE",
+      "party": "RECORTES CERO-GRUPO VERDE",
+      "family": "RECORTES CERO-GRUPO VERDE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "DL",
+      "party": "Democràcia i Llibertat",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "ERC-CATSÍ",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "EN COMÚ",
+      "party": "En Comú Podem",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Variants de marca electoral; composició variable.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "PSC-PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "C's",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "unio.cat",
+      "party": "unio.cat",
+      "family": "unio.cat",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "RECORTES CERO-GRUPO VERDE",
+      "party": "RECORTES CERO-GRUPO VERDE",
+      "family": "RECORTES CERO-GRUPO VERDE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "PCPC",
+      "party": "PCPC",
+      "family": "PCPC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "name": "UPYD",
+      "party": "UPyD",
+      "family": "UPyD",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "name": "JxSí",
+      "party": "JxSí",
+      "family": "JxSí",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "name": "CUP",
+      "party": "CUP",
+      "family": "CUP",
+      "note": "Variants de marca electoral CUP; coalicions no desagregades.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "name": "Ciutadans",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "name": "CatSíqueesPot",
+      "party": "Catalunya Sí que es Pot",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "name": "unio.cat",
+      "party": "unio.cat",
+      "family": "unio.cat",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "name": "Recortes Cero-Els Verds",
+      "party": "Recortes Cero-Els Verds",
+      "family": "Recortes Cero-Els Verds",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "name": "Junts per SFC",
+      "party": "Junts per Sant Feliu de Codines",
+      "family": "Junts per Sant Feliu de Codines (local)",
+      "note": "Candidatura local; no es fusiona amb Junts per Catalunya.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "name": "SI",
+      "party": "SI",
+      "family": "SI",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "name": "ERC-NECat-EPDD",
+      "party": "ERC-NECat-EPDD",
+      "family": "Republicana · ERC",
+      "note": "Coalició europea; només família.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "name": "PSC-PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "name": "ICV-EUiA",
+      "party": "ICV-EUiA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "name": "C's",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "name": "Altres",
+      "party": "Altres",
+      "family": "Altres",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "ICV",
+      "party": "ICV",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Partit diferenciat.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "SI",
+      "party": "SI",
+      "family": "SI",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "C's",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "CUP",
+      "party": "CUP",
+      "family": "CUP",
+      "note": "Variants de marca electoral CUP; coalicions no desagregades.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "PxC",
+      "party": "PxC",
+      "family": "PxC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "name": "Altres",
+      "party": "Altres",
+      "family": "Altres",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "PSC-PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "ERC-RI.cat",
+      "party": "ERC-RI.cat",
+      "family": "Republicana · ERC",
+      "note": "Coalició; només família.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "ICV-EUiA",
+      "party": "ICV-EUiA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "PxC",
+      "party": "PxC",
+      "family": "PxC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "Eb",
+      "party": "Eb",
+      "family": "Eb",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "PIRATA.CAT",
+      "party": "PIRATA.CAT",
+      "family": "PIRATA.CAT",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "PACMA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "UPyD",
+      "party": "UPyD",
+      "family": "UPyD",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "ANTICAPITALISTES",
+      "party": "ANTICAPITALISTES",
+      "family": "ANTICAPITALISTES",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "name": "U.C.E.",
+      "party": "U.C.E.",
+      "family": "U.C.E.",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "name": "SI",
+      "party": "SI",
+      "family": "SI",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "name": "ERC-Edpv-V",
+      "party": "ERC-Edpv-V",
+      "family": "Republicana · ERC",
+      "note": "Coalició europea; només família.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "name": "ICV-EUiA",
+      "party": "ICV-EUiA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "name": "Altres partits",
+      "party": "Altres partits",
+      "family": "Altres partits",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés",
+      "name": "PSC-PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés",
+      "name": "ICV-EUiA",
+      "party": "ICV-EUiA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals",
+      "name": "ISF-FIC",
+      "party": "ISF-FIC",
+      "family": "ISF-FIC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "name": "PSC-CpC",
+      "party": "PSC-CpC",
+      "family": "Socialista · PSC",
+      "note": "Coalició PSC–Ciutadans pel Canvi; només agrupació de família.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "name": "ICV-EUiA",
+      "party": "ICV-EUiA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "name": "Altres partits",
+      "party": "Altres partits",
+      "family": "Altres partits",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "name": "ICV-EUiA",
+      "party": "ICV-EUiA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "name": "Altres partits",
+      "party": "Altres partits",
+      "family": "Altres partits",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés",
+      "name": "PSC-PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés",
+      "name": "ICV-EUiA",
+      "party": "ICV-EUiA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2003-05-25",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2003-05-25",
+      "type": "Municipals",
+      "name": "PSC-PM-ISF",
+      "party": "PSC-PM-ISF",
+      "family": "PSC-PM-ISF",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2003-05-25",
+      "type": "Municipals",
+      "name": "ISFC-FIC",
+      "party": "ISFC-FIC",
+      "family": "ISFC-FIC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2003-05-25",
+      "type": "Municipals",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2003-05-25",
+      "type": "Municipals",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "name": "ISF-FIC",
+      "party": "ISF-FIC",
+      "family": "ISF-FIC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "name": "IC-V-EPM",
+      "party": "IC-V-EPM",
+      "family": "IC-V-EPM",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "name": "NSFC",
+      "party": "NSFC",
+      "family": "NSFC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals",
+      "name": "ISF",
+      "party": "ISF",
+      "family": "ISF",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals",
+      "name": "IC-EV",
+      "party": "IC-EV",
+      "family": "IC-EV",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "CIU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "PEP",
+      "party": "PEP",
+      "family": "PEP",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "IU",
+      "party": "IU",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "CEC",
+      "party": "CEC",
+      "family": "CEC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "RUIZ-MATEOS",
+      "party": "RUIZ-MATEOS",
+      "family": "RUIZ-MATEOS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "FORO Y CDS",
+      "party": "FORO Y CDS",
+      "family": "FORO Y CDS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "GV",
+      "party": "GV",
+      "family": "GV",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "CPNT",
+      "party": "CPNT",
+      "family": "CPNT",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "JYB",
+      "party": "JYB",
+      "family": "JYB",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "HB",
+      "party": "HB",
+      "family": "HB",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "BNG",
+      "party": "BNG",
+      "family": "BNG",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "PCPE",
+      "party": "PCPE",
+      "family": "PCPE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "PAS",
+      "party": "PAS",
+      "family": "PAS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "EU",
+      "party": "EU",
+      "family": "EU",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "FE-JONS",
+      "party": "FE-JONS",
+      "family": "FE-JONS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "CTC",
+      "party": "CTC",
+      "family": "CTC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1994-06-12",
+      "type": "Europees",
+      "name": "PH",
+      "party": "PH",
+      "family": "PH",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "CIU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "IU",
+      "party": "IU",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "VERDES",
+      "party": "VERDES",
+      "family": "VERDES",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "PEC-VERDE",
+      "party": "PEC-VERDE",
+      "family": "PEC-VERDE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "CDS",
+      "party": "CDS",
+      "family": "CDS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "LE",
+      "party": "LE",
+      "family": "LE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "PST",
+      "party": "PST",
+      "family": "PST",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "ARM-ADE",
+      "party": "ARM-ADE",
+      "family": "ARM-ADE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "POR",
+      "party": "POR",
+      "family": "POR",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1993-06-06",
+      "type": "Congrés",
+      "name": "FE (A)",
+      "party": "FE (A)",
+      "family": "FE (A)",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1991-05-26",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1991-05-26",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1991-05-26",
+      "type": "Municipals",
+      "name": "IC",
+      "party": "IC",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Marca històrica diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-10-29",
+      "type": "Congrés",
+      "name": "CIU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-10-29",
+      "type": "Congrés",
+      "name": "PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-10-29",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-10-29",
+      "type": "Congrés",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-10-29",
+      "type": "Congrés",
+      "name": "IU",
+      "party": "IU",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-10-29",
+      "type": "Congrés",
+      "name": "CDS",
+      "party": "CDS",
+      "family": "CDS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1989-10-29",
+      "type": "Congrés",
+      "name": "PST",
+      "party": "PST",
+      "family": "PST",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "CIU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "PEP",
+      "party": "PEP",
+      "family": "PEP",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "IU",
+      "party": "IU",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "RUIZ-MATEOS",
+      "party": "RUIZ-MATEOS",
+      "family": "RUIZ-MATEOS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "HB",
+      "party": "HB",
+      "family": "HB",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "BNG",
+      "party": "BNG",
+      "family": "BNG",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "FE-JONS",
+      "party": "FE-JONS",
+      "family": "FE-JONS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "PH",
+      "party": "PH",
+      "family": "PH",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "CN",
+      "party": "CN",
+      "family": "CN",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1989-06-15",
+      "type": "Europees",
+      "name": "PCAR",
+      "party": "PCAR",
+      "family": "PCAR",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1987-06-10",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1987-06-10",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1987-06-10",
+      "type": "Municipals",
+      "name": "IPC",
+      "party": "IPC",
+      "family": "IPC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "CIU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "AP-PDP-PL",
+      "party": "AP-PDP-PL",
+      "family": "Conservadora · AP/PP",
+      "note": "Coalició històrica; només família.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "IU",
+      "party": "IU",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "CDS",
+      "party": "CDS",
+      "family": "CDS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "PCC",
+      "party": "PCC",
+      "family": "PCC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "VERDE",
+      "party": "VERDE",
+      "family": "VERDE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "AV",
+      "party": "AV",
+      "family": "AV",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "MUC",
+      "party": "MUC",
+      "family": "MUC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "PSDC",
+      "party": "PSDC",
+      "family": "PSDC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "UCE",
+      "party": "UCE",
+      "family": "UCE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "UPR",
+      "party": "UPR",
+      "family": "UPR",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "PST",
+      "party": "PST",
+      "family": "PST",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "POSI",
+      "party": "POSI",
+      "family": "POSI",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "PORE",
+      "party": "PORE",
+      "family": "PORE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "PED",
+      "party": "PED",
+      "family": "PED",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1986-06-22",
+      "type": "Congrés",
+      "name": "PROV",
+      "party": "PROV",
+      "family": "PROV",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1983-05-08",
+      "type": "Municipals",
+      "name": "INDEP",
+      "party": "INDEP",
+      "family": "INDEP",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1983-05-08",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1983-05-08",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1983-05-08",
+      "type": "Municipals",
+      "name": "PSUC",
+      "party": "PSUC",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Antecedent històric, no equivalència de partit.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés",
+      "name": "CIU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés",
+      "name": "PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés",
+      "name": "CDS",
+      "party": "CDS",
+      "family": "CDS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés",
+      "name": "PCC",
+      "party": "PCC",
+      "family": "PCC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés",
+      "name": "UCE",
+      "party": "UCE",
+      "family": "UCE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1982-10-28",
+      "type": "Congrés",
+      "name": "PST",
+      "party": "PST",
+      "family": "PST",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1979-04-03",
+      "type": "Municipals",
+      "name": "AGRUP/1",
+      "party": "AGRUP/1",
+      "family": "AGRUP/1",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1979-04-03",
+      "type": "Municipals",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1979-04-03",
+      "type": "Municipals",
+      "name": "PSUC",
+      "party": "PSUC",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Antecedent històric, no equivalència de partit.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1979-04-03",
+      "type": "Municipals",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Variants de la candidatura socialista municipal.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "PDPC",
+      "party": "PDPC",
+      "family": "PDPC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "UDC-IDCC",
+      "party": "UDC-IDCC",
+      "family": "UDC-IDCC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "PSOE",
+      "party": "PSOE (1977)",
+      "family": "Socialista · PSC",
+      "note": "Candidatura anterior a la constitució del PSC actual; només família.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "PCE",
+      "party": "PCE",
+      "family": "PCE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "UCD",
+      "party": "UCD",
+      "family": "UCD",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "AP",
+      "party": "AP",
+      "family": "Conservadora · AP/PP",
+      "note": "Antecedent històric, no equivalència estricta.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "EC-FED",
+      "party": "EC-FED",
+      "family": "EC-FED",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "PSP-US",
+      "party": "PSP-US",
+      "family": "PSP-US",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "AN18",
+      "party": "AN18",
+      "family": "AN18",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "FUT",
+      "party": "FUT",
+      "family": "FUT",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "DSCC",
+      "party": "DSCC",
+      "family": "DSCC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "ASDCI",
+      "party": "ASDCI",
+      "family": "ASDCI",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "AET",
+      "party": "AET",
+      "family": "AET",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "RSE",
+      "party": "RSE",
+      "family": "RSE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "1977-06-15",
+      "type": "Congrés",
+      "name": "LLIGA",
+      "party": "LLIGA",
+      "family": "LLIGA",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "CiU",
+      "party": "CiU",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "note": "Federació/coalició CDC–UDC; no s’atribueix a Junts.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PSC",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "note": "Denominacions de la candidatura socialista a Catalunya; el 1977 PSOE es conserva separat per prudència.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "P.P.",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "ICV-EUiA",
+      "party": "ICV-EUiA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "note": "Coalició diferenciada.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "Esquerra",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "note": "Variants de denominació electoral d’ERC; marca electoral, no repartiment intern de vots.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "C's",
+      "party": "Ciutadans",
+      "family": "Ciutadans",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "SI",
+      "party": "SI",
+      "family": "SI",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PxC",
+      "party": "PxC",
+      "family": "PxC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "RI.cat",
+      "party": "RI.cat",
+      "family": "RI.cat",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "Eb-CenB",
+      "party": "Eb-CenB",
+      "family": "Eb-CenB",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "EV-GVE",
+      "party": "EV-GVE",
+      "family": "EV-GVE",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PACMA-ANIMALISTA",
+      "party": "PACMA",
+      "family": "PACMA",
+      "note": "Variants de denominació.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "DES DE BAIX",
+      "party": "DES DE BAIX",
+      "family": "DES DE BAIX",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PIRATA.CAT",
+      "party": "PIRATA.CAT",
+      "family": "PIRATA.CAT",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "UPyD",
+      "party": "UPyD",
+      "family": "UPyD",
+      "note": "Variants ortogràfiques.",
+      "status": "criteri editorial provisional"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "CORI",
+      "party": "CORI",
+      "family": "CORI",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PDLPEA",
+      "party": "PDLPEA",
+      "family": "PDLPEA",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PCPC",
+      "party": "PCPC",
+      "family": "PCPC",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "ALTERNATIVA DE GOVERN",
+      "party": "ALTERNATIVA DE GOVERN",
+      "family": "ALTERNATIVA DE GOVERN",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PUM+J",
+      "party": "PUM+J",
+      "family": "PUM+J",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PFiV",
+      "party": "PFiV",
+      "family": "PFiV",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "P.O.S.I.",
+      "party": "P.O.S.I.",
+      "family": "P.O.S.I.",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "FE de las JONS",
+      "party": "FE de las JONS",
+      "family": "FE de las JONS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PRE-IR",
+      "party": "PRE-IR",
+      "family": "PRE-IR",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PCAS",
+      "party": "PCAS",
+      "family": "PCAS",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "PH",
+      "party": "PH",
+      "family": "PH",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "U.C.E.",
+      "party": "U.C.E.",
+      "family": "U.C.E.",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "GN",
+      "party": "GN",
+      "family": "GN",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "name": "M.S.R.",
+      "party": "M.S.R.",
+      "family": "M.S.R.",
+      "note": "Sense equivalència assignada; es conserva la denominació original.",
+      "status": "sense agrupar"
+    }
+  ]
+}
