@@ -210,10 +210,6 @@
     {
       "date": "2026-11-29",
       "type": "Congrés"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "Congrés"
     }
   ],
   "participation": [
@@ -554,6 +550,96 @@
       "source": "CatalunyaInfo (recopilació)",
       "url": "https://www.catalunyainfo.com/ca/eleccions/sant-feliu-de-codines/",
       "status": "font secundària"
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 63.72,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2011/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 65.76,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2015/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 60.61,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2016/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 75.37,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2019-28A/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 69.53,
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2019/generales/congreso/09/08/210.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 80.16,
+      "source": "Generalitat · resultats definitius",
+      "url": "https://gencat.cat/economia/resultats-parlament2017/09AU/DAU0908921099.htm?lang=ca",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 50.83,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-eleccions-14f-a-sant-feliu-de-codines-junts-per-catalunya-repeteix-victoria-tot-i-perdre-suport.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "time": "final",
+      "percent": 39.96,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-les-eleccions-al-parlament-europeu.html",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "time": "final",
+      "percent": 64.64,
+      "source": "El País (recopilació electoral)",
+      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
+      "status": "calculat a partir de recomptes publicats"
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "time": "final",
+      "percent": 36.33,
+      "source": "El País / Periódico de Ibiza (recopilació electoral)",
+      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
+      "status": "calculat a partir de recomptes publicats"
     }
   ],
   "results": [
@@ -810,6 +896,816 @@
           "votes": 552
         }
       ]
+    },
+    {
+      "date": "2011-11-20",
+      "type": "Congrés",
+      "census": 4176,
+      "voters": 2661,
+      "blank": 54,
+      "invalid": 82,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 998,
+          "seats": null
+        },
+        {
+          "name": "PSC-PSOE",
+          "votes": 502,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 361,
+          "seats": null
+        },
+        {
+          "name": "ERC-RI.cat",
+          "votes": 300,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 186,
+          "seats": null
+        },
+        {
+          "name": "PxC",
+          "votes": 57,
+          "seats": null
+        },
+        {
+          "name": "Eb",
+          "votes": 54,
+          "seats": null
+        },
+        {
+          "name": "PIRATA.CAT",
+          "votes": 23,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 19,
+          "seats": null
+        },
+        {
+          "name": "UPyD",
+          "votes": 13,
+          "seats": null
+        },
+        {
+          "name": "ANTICAPITALISTES",
+          "votes": 9,
+          "seats": null
+        },
+        {
+          "name": "U.C.E.",
+          "votes": 3,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2011/generales/congreso/09/08/210.html",
+      "note": ""
+    },
+    {
+      "date": "2015-12-20",
+      "type": "Congrés",
+      "census": 4296,
+      "voters": 2825,
+      "blank": 22,
+      "invalid": 19,
+      "parties": [
+        {
+          "name": "DL",
+          "votes": 704,
+          "seats": null
+        },
+        {
+          "name": "ERC-CATSÍ",
+          "votes": 679,
+          "seats": null
+        },
+        {
+          "name": "EN COMÚ",
+          "votes": 639,
+          "seats": null
+        },
+        {
+          "name": "PSC-PSOE",
+          "votes": 261,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 201,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 167,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 58,
+          "seats": null
+        },
+        {
+          "name": "unio.cat",
+          "votes": 54,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GRUPO VERDE",
+          "votes": 8,
+          "seats": null
+        },
+        {
+          "name": "PCPC",
+          "votes": 8,
+          "seats": null
+        },
+        {
+          "name": "UPYD",
+          "votes": 5,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2015/generales/congreso/09/08/210.html",
+      "note": ""
+    },
+    {
+      "date": "2016-06-26",
+      "type": "Congrés",
+      "census": 4329,
+      "voters": 2624,
+      "blank": 31,
+      "invalid": 30,
+      "parties": [
+        {
+          "name": "ERC-CATSÍ",
+          "votes": 743,
+          "seats": null
+        },
+        {
+          "name": "ECP",
+          "votes": 592,
+          "seats": null
+        },
+        {
+          "name": "CDC",
+          "votes": 572,
+          "seats": null
+        },
+        {
+          "name": "PSC-PSOE",
+          "votes": 231,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 197,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 159,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 59,
+          "seats": null
+        },
+        {
+          "name": "PCPC",
+          "votes": 7,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GRUPO VERDE",
+          "votes": 3,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2016/generales/congreso/09/08/210.html",
+      "note": ""
+    },
+    {
+      "date": "2019-04-28",
+      "type": "Congrés",
+      "census": 4584,
+      "voters": 3455,
+      "blank": 23,
+      "invalid": 20,
+      "parties": [
+        {
+          "name": "ERC-SOBIRANISTES",
+          "votes": 1209,
+          "seats": null
+        },
+        {
+          "name": "JxCAT-JUNTS",
+          "votes": 635,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 509,
+          "seats": null
+        },
+        {
+          "name": "ECP-GUANYEM EL CANVI",
+          "votes": 437,
+          "seats": null
+        },
+        {
+          "name": "Cs",
+          "votes": 218,
+          "seats": null
+        },
+        {
+          "name": "FRONT REPUBLICÀ",
+          "votes": 158,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 93,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 82,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 64,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GV",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "CNV",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PCPC",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "IZQP",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2019-28A/generales/congreso/09/08/210.html",
+      "note": ""
+    },
+    {
+      "date": "2019-11-10",
+      "type": "Congrés",
+      "census": 4640,
+      "voters": 3226,
+      "blank": 24,
+      "invalid": 26,
+      "parties": [
+        {
+          "name": "ERC-SOBIRANISTES",
+          "votes": 1001,
+          "seats": null
+        },
+        {
+          "name": "JxCAT-JUNTS",
+          "votes": 674,
+          "seats": null
+        },
+        {
+          "name": "PSOE",
+          "votes": 383,
+          "seats": null
+        },
+        {
+          "name": "CUP-PR",
+          "votes": 348,
+          "seats": null
+        },
+        {
+          "name": "ECP-GUANYEM EL CANVI",
+          "votes": 346,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 131,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 120,
+          "seats": null
+        },
+        {
+          "name": "Cs",
+          "votes": 94,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 37,
+          "seats": null
+        },
+        {
+          "name": "MÁS PAÍS",
+          "votes": 30,
+          "seats": null
+        },
+        {
+          "name": "I.Fem",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "PCPE",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GV",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PUM+J",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PCTE",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://resultados.elpais.com/elecciones/2019/generales/congreso/09/08/210.html",
+      "note": ""
+    },
+    {
+      "date": "2017-12-21",
+      "type": "Parlament",
+      "census": 4492,
+      "voters": 3601,
+      "blank": 24,
+      "invalid": 21,
+      "parties": [
+        {
+          "name": "JUNTSxCAT",
+          "votes": 1209,
+          "seats": null
+        },
+        {
+          "name": "ERC-CatSí",
+          "votes": 1015,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 549,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 264,
+          "seats": null
+        },
+        {
+          "name": "CUP",
+          "votes": 248,
+          "seats": null
+        },
+        {
+          "name": "CatComú-Podem",
+          "votes": 159,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 67,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 35,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GRUPO VERDE",
+          "votes": 10,
+          "seats": null
+        },
+        {
+          "name": "DIÀLEG (C. RETIRADA)",
+          "votes": 0,
+          "seats": null
+        }
+      ],
+      "source": "Generalitat · resultats definitius",
+      "url": "https://gencat.cat/economia/resultats-parlament2017/09AU/DAU0908921099.htm?lang=ca",
+      "note": ""
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "census": 4726,
+      "voters": 2402,
+      "blank": 19,
+      "invalid": 37,
+      "parties": [
+        {
+          "name": "JxCat",
+          "votes": 725,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 654,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 329,
+          "seats": null
+        },
+        {
+          "name": "CUP-G",
+          "votes": 234,
+          "seats": null
+        },
+        {
+          "name": "ECP-PEC",
+          "votes": 96,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 91,
+          "seats": null
+        },
+        {
+          "name": "PDeCAT",
+          "votes": 79,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 52,
+          "seats": null
+        },
+        {
+          "name": "Cs",
+          "votes": 43,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-GV-M",
+          "votes": 14,
+          "seats": null
+        },
+        {
+          "name": "MPIC",
+          "votes": 11,
+          "seats": null
+        },
+        {
+          "name": "FNC",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "PNC",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "PCTC",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "IZQP",
+          "votes": 2,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-eleccions-14f-a-sant-feliu-de-codines-junts-per-catalunya-repeteix-victoria-tot-i-perdre-suport.html",
+      "note": "Cens calculat sumant votants i abstencions publicats."
+    },
+    {
+      "date": "2004-06-13",
+      "type": "Europees",
+      "census": 3714,
+      "voters": 1484,
+      "blank": 10,
+      "invalid": 4,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 454,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 450,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 265,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 179,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 102,
+          "seats": null
+        },
+        {
+          "name": "Altres partits",
+          "votes": 20,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-les-eleccions-al-parlament-europeu.html",
+      "note": "Votants calculats a partir dels recomptes; altres partits agrupats."
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Europees",
+      "census": 4616,
+      "voters": 2984,
+      "blank": 27,
+      "invalid": 17,
+      "parties": [
+        {
+          "name": "JxCAT-JUNTS",
+          "votes": 1196,
+          "seats": null
+        },
+        {
+          "name": "ERC-ARA REPÚBLIQUES",
+          "votes": 900,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 367,
+          "seats": null
+        },
+        {
+          "name": "CeC-PODEMOS",
+          "votes": 143,
+          "seats": null
+        },
+        {
+          "name": "Cs",
+          "votes": 115,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 83,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 45,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 44,
+          "seats": null
+        },
+        {
+          "name": "I.Fem",
+          "votes": 10,
+          "seats": null
+        },
+        {
+          "name": "PCPE/PCPC",
+          "votes": 8,
+          "seats": null
+        },
+        {
+          "name": "CV-EC",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "PIRATES",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO-LV-GVE",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "MCR",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "ADÑ",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "VOLT",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "CPE",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PCTE",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PH",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "IGRE",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "El País (recopilació electoral)",
+      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
+      "note": ""
+    },
+    {
+      "date": "2024-06-09",
+      "type": "Europees",
+      "census": 4943,
+      "voters": 1796,
+      "blank": 6,
+      "invalid": 12,
+      "parties": [
+        {
+          "name": "JUNTS UE",
+          "votes": 540,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 394,
+          "seats": null
+        },
+        {
+          "name": "ERC-ARA REPÚBLIQUES",
+          "votes": 377,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 130,
+          "seats": null
+        },
+        {
+          "name": "PODEMOS",
+          "votes": 77,
+          "seats": null
+        },
+        {
+          "name": "COMUNS SUMAR",
+          "votes": 69,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 59,
+          "seats": null
+        },
+        {
+          "name": "SALF",
+          "votes": 45,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 30,
+          "seats": null
+        },
+        {
+          "name": "FO",
+          "votes": 9,
+          "seats": null
+        },
+        {
+          "name": "IE",
+          "votes": 7,
+          "seats": null
+        },
+        {
+          "name": "PIRATES.CAT / REBELS",
+          "votes": 7,
+          "seats": null
+        },
+        {
+          "name": "PCPE/PCPC",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "Cs",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "PFAC",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "PMR",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "PCTC",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "EXISTE",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "CRT",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "EXTREMEÑOS",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "GLG",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "CEUS",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "J.U.E.X.",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "SAE",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "FE de las JONS",
+          "votes": 1,
+          "seats": null
+        }
+      ],
+      "source": "El País / Periódico de Ibiza (recopilació electoral)",
+      "url": "https://elpais.com/internacional/elecciones/europeas/19/09/08/210/",
+      "note": ""
     }
   ],
   "archive": [
