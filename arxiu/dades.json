@@ -766,6 +766,15 @@
       "source": "Público · hemeroteca electoral",
       "url": "https://www.publico.es/resultados-elecciones/europeas/1994/espana/catalunya/barcelona/sant-feliu-de-codines",
       "status": "calculat"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 60.58,
+      "source": "Generalitat",
+      "url": "https://gencat.cat/eleccions/epc2010resultats/09pdf/C09-DOSSIER_L1.pdf",
+      "status": "oficial"
     }
   ],
   "results": [
@@ -3136,6 +3145,165 @@
       "source": "Público",
       "url": "https://www.publico.es/resultados-elecciones/generales/1977/congreso/catalunya/barcelona/sant-feliu-de-codines",
       "status": "font secundària"
+    },
+    {
+      "date": "2010-11-28",
+      "type": "Parlament",
+      "census": 4054,
+      "voters": 2456,
+      "blank": 84,
+      "invalid": 20,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 1095,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 326,
+          "seats": null
+        },
+        {
+          "name": "P.P.",
+          "votes": 129,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 152,
+          "seats": null
+        },
+        {
+          "name": "Esquerra",
+          "votes": 222,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 42,
+          "seats": null
+        },
+        {
+          "name": "SI",
+          "votes": 253,
+          "seats": null
+        },
+        {
+          "name": "PxC",
+          "votes": 48,
+          "seats": null
+        },
+        {
+          "name": "RI.cat",
+          "votes": 27,
+          "seats": null
+        },
+        {
+          "name": "Eb-CenB",
+          "votes": 13,
+          "seats": null
+        },
+        {
+          "name": "EV-GVE",
+          "votes": 9,
+          "seats": null
+        },
+        {
+          "name": "PACMA-ANIMALISTA",
+          "votes": 14,
+          "seats": null
+        },
+        {
+          "name": "DES DE BAIX",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PIRATA.CAT",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "UPyD",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "CORI",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "PDLPEA",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "PCPC",
+          "votes": 4,
+          "seats": null
+        },
+        {
+          "name": "ALTERNATIVA DE GOVERN",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PUM+J",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PFiV",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "P.O.S.I.",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "FE de las JONS",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "PRE-IR",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "PCAS",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "PH",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "U.C.E.",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "GN",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "M.S.R.",
+          "votes": 0,
+          "seats": null
+        }
+      ],
+      "source": "Generalitat · recompte definitiu",
+      "url": "https://gencat.cat/eleccions/epc2010resultats/09pdf/C09-DOSSIER_L1.pdf",
+      "status": "recompte quadrat",
+      "note": "Dossier oficial, columna de Sant Feliu de Codines."
     }
   ],
   "archive": [
