@@ -3864,6 +3864,105 @@
       "family": "M.S.R.",
       "note": "Sense equivalència assignada; es conserva la denominació original.",
       "status": "sense agrupar"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "PSC-PSOE",
+      "party": "PSC",
+      "family": "Socialista · PSC",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "ERC",
+      "party": "ERC",
+      "family": "Republicana · ERC",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "JxCAT",
+      "party": "Junts per Catalunya",
+      "family": "Espai convergent (CiU/CDC i successors)",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "Comuns-FA",
+      "party": "Comuns-FA",
+      "family": "Espai ecosocialista i esquerra transformadora",
+      "status": "criteri editorial provisional",
+      "note": "Agrupació de família amb Sumar 2023; marques diferenciades."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "PP",
+      "party": "PP",
+      "family": "Conservadora · AP/PP",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "VOX",
+      "party": "Vox",
+      "family": "Vox",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "Alhora",
+      "party": "Alhora",
+      "family": "Alhora",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "Partit Comunista",
+      "party": "Partit Comunista",
+      "family": "Partit Comunista",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "SALF",
+      "party": "SALF",
+      "family": "SALF",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "Frente Obrero",
+      "party": "Frente Obrero",
+      "family": "Frente Obrero",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
+    },
+    {
+      "date": "2026-11-29",
+      "type": "Congrés",
+      "name": "Democracia sXXI",
+      "party": "Democracia sXXI",
+      "family": "Democracia sXXI",
+      "status": "criteri editorial provisional",
+      "note": "Correspondència amb la denominació del full de redacció; pendent de contrast amb candidatura oficial."
     }
   ]
 }
