@@ -1,7 +1,7 @@
 {
-  "schema": 1,
+  "schema": 2,
   "municipality": "Sant Feliu de Codines",
-  "note": "Inventari inicial de convocatòries; calendari pendent de contrast. Dades pròpies transcrites de publicacions facilitades a la redacció; no són dades oficials.",
+  "note": "Inventari inicial; les fitxes incorporen dades publicades i pròpies amb font. Les absències no equivalen a zero.",
   "elections": [
     {
       "date": "1977-06-15",
@@ -312,7 +312,1185 @@
       "percent": 80.16,
       "source": "Ona Codinenca",
       "status": "propi"
+    },
+    {
+      "date": "2023-05-28",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 57.26,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "calculat; discrepància amb percentatge publicat"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 65.42,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 61.9,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 61.4,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 62.13,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "2003-05-25",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 63.42,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 63.2,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 70.61,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "1991-05-26",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 62.39,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "1987-06-10",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 70.83,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "1983-05-08",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 79.91,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "1979-04-03",
+      "type": "Municipals",
+      "time": "final",
+      "percent": 79.96,
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "status": "oficial · calculat"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "time": "13:00",
+      "percent": 23.59,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "time": "18:00",
+      "percent": 41.05,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 52.66,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "time": "13:00",
+      "percent": 18.09,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "time": "18:00",
+      "percent": 42.68,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2021-02-14",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 50.82,
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 58.38,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-eleccions-al-parlament-de-catalunya-2006.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 76.91,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/6841-resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
+      "status": "publicat"
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "time": "final",
+      "percent": 69.51,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
+      "status": "publicat"
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "time": "final",
+      "percent": 46.54,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-les-eleccions-al-parlament-europeu-a-sant-feliu-de-codines.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "time": "final",
+      "percent": 35.99,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-al-parlament-europeu-2009-celebrades-el-7-de-juny.html",
+      "status": "publicat"
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 69.41,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
+      "status": "publicat"
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés",
+      "time": "final",
+      "percent": 76.75,
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
+      "status": "publicat"
     }
   ],
-  "results": []
+  "results": [
+    {
+      "date": "2023-05-28",
+      "type": "Municipals",
+      "census": 4846,
+      "voters": 2775,
+      "partyVotes": 2727,
+      "blank": 20,
+      "invalid": 28,
+      "reported": 56.7,
+      "parties": [
+        {
+          "name": "Primàries Codines",
+          "votes": null,
+          "seats": 6
+        },
+        {
+          "name": "Junts per Sant Feliu de Codines",
+          "votes": null,
+          "seats": 5
+        },
+        {
+          "name": "PSC",
+          "votes": null,
+          "seats": 1
+        },
+        {
+          "name": "Junts per Catalunya",
+          "votes": null,
+          "seats": 1
+        },
+        {
+          "name": "ERC",
+          "votes": null,
+          "seats": 0
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "El percentatge publicat per Idescat (56,7%) discrepa de votants/cens (57,26%); es mostra el valor calculat.",
+      "partyUrl": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-municipals-2023-primaries-primera-forca-amb-un-regidor-mes-que-junts-per-sant-feliu-de-codines-.html"
+    },
+    {
+      "date": "2019-05-26",
+      "type": "Municipals",
+      "census": 4621,
+      "voters": 3023,
+      "partyVotes": 2976,
+      "blank": 23,
+      "invalid": 24,
+      "reported": 65.4,
+      "parties": [],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Detall de candidatures pendent."
+    },
+    {
+      "date": "2015-05-24",
+      "type": "Municipals",
+      "census": 4286,
+      "voters": 2653,
+      "partyVotes": 2585,
+      "blank": 45,
+      "invalid": 23,
+      "reported": 61.9,
+      "parties": [
+        {
+          "name": "Junts per Sant Feliu de Codines",
+          "votes": 1432,
+          "seats": 8
+        },
+        {
+          "name": "CiU",
+          "votes": 539,
+          "seats": 3
+        },
+        {
+          "name": "PSC-CP",
+          "votes": 252,
+          "seats": 1
+        },
+        {
+          "name": "ERC-AM",
+          "votes": 290,
+          "seats": 1
+        },
+        {
+          "name": "PP",
+          "votes": 39,
+          "seats": 0
+        },
+        {
+          "name": "SI",
+          "votes": 33,
+          "seats": 0
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Candidatures i regidors: Ajuntament. Participació calculada a partir d'Idescat.",
+      "partyUrl": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-les-eleccions-municipals-2015.html"
+    },
+    {
+      "date": "2011-05-22",
+      "type": "Municipals",
+      "census": 4150,
+      "voters": 2548,
+      "partyVotes": 2425,
+      "blank": 70,
+      "invalid": 53,
+      "reported": 61.4,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 1708,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 408,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 58,
+          "seats": null
+        },
+        {
+          "name": "IC",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 89,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 162,
+          "seats": null
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. Dades de candidatures provisionals.",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+    },
+    {
+      "date": "2007-05-27",
+      "type": "Municipals",
+      "census": 3921,
+      "voters": 2436,
+      "partyVotes": 2298,
+      "blank": 80,
+      "invalid": 58,
+      "reported": 62.1,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 1332,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 576,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 54,
+          "seats": null
+        },
+        {
+          "name": "IC",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 150,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 186,
+          "seats": null
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. ",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+    },
+    {
+      "date": "2003-05-25",
+      "type": "Municipals",
+      "census": 3751,
+      "voters": 2379,
+      "partyVotes": 2276,
+      "blank": 72,
+      "invalid": 31,
+      "reported": 63.4,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 454,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 1071,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 65,
+          "seats": null
+        },
+        {
+          "name": "IC",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 273,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 413,
+          "seats": null
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. ",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+    },
+    {
+      "date": "1999-06-13",
+      "type": "Municipals",
+      "census": 3514,
+      "voters": 2221,
+      "partyVotes": 2144,
+      "blank": 47,
+      "invalid": 30,
+      "reported": 63.2,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 510,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 903,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 37,
+          "seats": null
+        },
+        {
+          "name": "IC",
+          "votes": 120,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 82,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 492,
+          "seats": null
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. ",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+    },
+    {
+      "date": "1995-05-28",
+      "type": "Municipals",
+      "census": 3222,
+      "voters": 2275,
+      "partyVotes": 2214,
+      "blank": 38,
+      "invalid": 23,
+      "reported": 70.6,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 371,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 479,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 134,
+          "seats": null
+        },
+        {
+          "name": "IC",
+          "votes": 246,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 375,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 609,
+          "seats": null
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. ",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+    },
+    {
+      "date": "1991-05-26",
+      "type": "Municipals",
+      "census": 2842,
+      "voters": 1773,
+      "partyVotes": 1675,
+      "blank": 51,
+      "invalid": 47,
+      "reported": 62.4,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 504,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 781,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "IC",
+          "votes": 390,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 0,
+          "seats": null
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. ",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+    },
+    {
+      "date": "1987-06-10",
+      "type": "Municipals",
+      "census": 2616,
+      "voters": 1853,
+      "partyVotes": 1642,
+      "blank": 111,
+      "invalid": 100,
+      "reported": 70.8,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 440,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 771,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "IC",
+          "votes": 431,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 0,
+          "seats": null
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. ",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+    },
+    {
+      "date": "1983-05-08",
+      "type": "Municipals",
+      "census": 2484,
+      "voters": 1985,
+      "partyVotes": 1949,
+      "blank": 10,
+      "invalid": 26,
+      "reported": 79.9,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 478,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 432,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "IC",
+          "votes": 305,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 734,
+          "seats": null
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. ",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+    },
+    {
+      "date": "1979-04-03",
+      "type": "Municipals",
+      "census": 2450,
+      "voters": 1959,
+      "partyVotes": 1943,
+      "blank": 6,
+      "invalid": 10,
+      "reported": 80,
+      "parties": [
+        {
+          "name": "PSC",
+          "votes": 395,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 536,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "IC",
+          "votes": 460,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 0,
+          "seats": null
+        },
+        {
+          "name": "Altres candidatures",
+          "votes": 552,
+          "seats": null
+        }
+      ],
+      "source": "Idescat",
+      "url": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=391",
+      "note": "Vots agrupats segons Idescat; no equivalen a llistes completes. ",
+      "partyUrl": "https://www.idescat.cat/pub/?geo=mun%3A082107&id=elem&n=392"
+    },
+    {
+      "date": "2024-05-12",
+      "type": "Parlament",
+      "census": 4920,
+      "voters": 2591,
+      "blank": 35,
+      "invalid": 28,
+      "reported": 52.66,
+      "parties": [
+        {
+          "name": "CAT-JUNTS",
+          "votes": 885,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 462,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 462,
+          "seats": null
+        },
+        {
+          "name": "CUP-DT",
+          "votes": 155,
+          "seats": null
+        },
+        {
+          "name": "ALIANÇA.CAT",
+          "votes": 131,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 130,
+          "seats": null
+        },
+        {
+          "name": "VOX",
+          "votes": 125,
+          "seats": null
+        },
+        {
+          "name": "COMUNS SUMAR",
+          "votes": 112,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 29,
+          "seats": null
+        },
+        {
+          "name": "ALHORA",
+          "votes": 20,
+          "seats": null
+        },
+        {
+          "name": "CS",
+          "votes": 6,
+          "seats": null
+        },
+        {
+          "name": "FO",
+          "votes": 5,
+          "seats": null
+        },
+        {
+          "name": "PCTC",
+          "votes": 3,
+          "seats": null
+        },
+        {
+          "name": "PUM+J",
+          "votes": 2,
+          "seats": null
+        },
+        {
+          "name": "RECORTES CERO",
+          "votes": 1,
+          "seats": null
+        },
+        {
+          "name": "IZQP-UNIDOS-DEF",
+          "votes": 0,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament / Ona Codinenca",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "note": ""
+    },
+    {
+      "date": "2006-11-01",
+      "type": "Parlament",
+      "census": 3820,
+      "voters": 2230,
+      "blank": 43,
+      "invalid": 17,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 945,
+          "seats": null
+        },
+        {
+          "name": "PSC-CpC",
+          "votes": 458,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 419,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 160,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 122,
+          "seats": null
+        },
+        {
+          "name": "Altres partits",
+          "votes": 66,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-eleccions-al-parlament-de-catalunya-2006.html?lang=ca",
+      "note": "Altres partits agrupats."
+    },
+    {
+      "date": "2015-09-27",
+      "type": "Parlament",
+      "census": 4298,
+      "blank": 20,
+      "invalid": 14,
+      "reported": 76.91,
+      "parties": [
+        {
+          "name": "JxSí",
+          "votes": 1961,
+          "seats": null
+        },
+        {
+          "name": "CUP",
+          "votes": 348,
+          "seats": null
+        },
+        {
+          "name": "Ciutadans",
+          "votes": 263,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 233,
+          "seats": null
+        },
+        {
+          "name": "CatSíqueesPot",
+          "votes": 199,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 150,
+          "seats": null
+        },
+        {
+          "name": "unio.cat",
+          "votes": 78,
+          "seats": null
+        },
+        {
+          "name": "PACMA",
+          "votes": 34,
+          "seats": null
+        },
+        {
+          "name": "Recortes Cero-Els Verds",
+          "votes": 11,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/6841-resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
+      "note": "La suma de vots publicats no concorda amb la participació publicada; no es presenta un total calculat."
+    },
+    {
+      "date": "2012-11-25",
+      "type": "Parlament",
+      "reported": 69.51,
+      "blank": 22,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 1200,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 648,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 231,
+          "seats": null
+        },
+        {
+          "name": "ICV",
+          "votes": 205,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 175,
+          "seats": null
+        },
+        {
+          "name": "SI",
+          "votes": 112,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 111,
+          "seats": null
+        },
+        {
+          "name": "CUP",
+          "votes": 107,
+          "seats": null
+        },
+        {
+          "name": "PxC",
+          "votes": 41,
+          "seats": null
+        },
+        {
+          "name": "Altres",
+          "votes": 95,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-a-sant-feliu-de-codines-de-les-eleccions-al-parlament-de-catalunya.html",
+      "note": "Altres candidatures agrupades; cens i nuls no publicats."
+    },
+    {
+      "date": "2014-05-25",
+      "type": "Europees",
+      "census": 4220,
+      "voters": 1964,
+      "blank": 30,
+      "invalid": 11,
+      "reported": 46.54,
+      "parties": [
+        {
+          "name": "ERC-NECat-EPDD",
+          "votes": 708,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 608,
+          "seats": null
+        },
+        {
+          "name": "PSC-PSOE",
+          "votes": 164,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 163,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 86,
+          "seats": null
+        },
+        {
+          "name": "C's",
+          "votes": 52,
+          "seats": null
+        },
+        {
+          "name": "Altres",
+          "votes": 142,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-les-eleccions-al-parlament-europeu-a-sant-feliu-de-codines.html?lang=ca",
+      "note": "Altres candidatures agrupades."
+    },
+    {
+      "date": "2009-06-07",
+      "type": "Europees",
+      "census": 3943,
+      "voters": 1419,
+      "blank": 72,
+      "invalid": 21,
+      "reported": 35.99,
+      "parties": [
+        {
+          "name": "CiU",
+          "votes": 450,
+          "seats": null
+        },
+        {
+          "name": "PSC",
+          "votes": 382,
+          "seats": null
+        },
+        {
+          "name": "ERC-Edpv-V",
+          "votes": 194,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 166,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 78,
+          "seats": null
+        },
+        {
+          "name": "Altres partits",
+          "votes": 56,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-al-parlament-europeu-2009-celebrades-el-7-de-juny.html",
+      "note": "Altres candidatures agrupades."
+    },
+    {
+      "date": "2008-03-09",
+      "type": "Congrés",
+      "census": 3893,
+      "voters": 2702,
+      "blank": 31,
+      "invalid": 23,
+      "reported": 69.41,
+      "parties": [
+        {
+          "name": "PSC-PSOE",
+          "votes": 1085,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 788,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 297,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 296,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 125,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
+      "note": "Només les candidatures publicades; llista parcial."
+    },
+    {
+      "date": "2004-03-14",
+      "type": "Congrés",
+      "reported": 76.75,
+      "parties": [
+        {
+          "name": "PSC-PSOE",
+          "votes": 725,
+          "seats": null
+        },
+        {
+          "name": "CiU",
+          "votes": 940,
+          "seats": null
+        },
+        {
+          "name": "PP",
+          "votes": 312,
+          "seats": null
+        },
+        {
+          "name": "ERC",
+          "votes": 673,
+          "seats": null
+        },
+        {
+          "name": "ICV-EUiA",
+          "votes": 136,
+          "seats": null
+        }
+      ],
+      "source": "Ajuntament",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-generals-el-psc-guanya-a-sant-feliu.html?lang=ca",
+      "note": "Comparativa de 2004 publicada el 2008; llista parcial."
+    }
+  ],
+  "archive": [
+    {
+      "title": "Eleccions al Parlament 2024",
+      "date": "2024-05-13",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/resultats-de-sant-feliu-de-codines-a-les-eleccions-del-parlament-de-catalunya-2024.html?lang=ca",
+      "source": "Ajuntament / Ona Codinenca"
+    },
+    {
+      "title": "Eleccions municipals 2023",
+      "date": "2023-05-29",
+      "url": "https://www.santfeliudecodines.cat/actualitat/noticies/eleccions-municipals-2023-primaries-primera-forca-amb-un-regidor-mes-que-junts-per-sant-feliu-de-codines-.html",
+      "source": "Ajuntament"
+    }
+  ]
 }
